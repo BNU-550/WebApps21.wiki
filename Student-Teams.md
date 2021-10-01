@@ -10,8 +10,8 @@ limkee19@gmail.com;
 hakeelkhan5@gmail.com;  
 reazssj4@gmail.com 
 
-Team name: ClutchCoders
-## ClutchCoders
+## Team name: ClutchCoders
+
 **Project Manager:** Kate Turton
 **Project Design:** Vincent Assolutissimamente
 **Lead Programmer: Matt Driver
