@@ -12,7 +12,7 @@ reazssj4@gmail.com
 
 ## Team name: ClutchCoders
 
-**Project Manager:** Kate Turton
-**Project Design:** Vincent Assolutissimamente
-**Lead Programmer: Matt Driver
+**Project Manager:** Kate Turton     
+**Project Design:** Vincent Assolutissimamente     
+**Lead Programmer: Matt Driver     
 
