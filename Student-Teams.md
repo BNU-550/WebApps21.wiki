@@ -7,10 +7,11 @@
 | Mohammed Ahmed | 21915819 | Lead Programmer | reazssj4@gmail.com |
 
 ## **Team Name:** EXPFarmers 
-
-**Dan Hale:** Designer, hale1388@gmail.com (personal), 21905680@bucks.ac.uk     
-**Tyronne Bradburn:** Project Manager, bradburntyronne@gmail.com (personal), 21516494@bucks.ac.uk      
-**Jason Huggins:** Lead Programmer, jasonhuggins11@outlook.com (personal), 22021121@bucks.ac.uk  
+| Name | Student ID | Job Role | Email |
+|------|------------|----------|-------|
+| Dan Hale | 21905680 |  Designer | 21905680@bucks.ac.uk |
+| Tyronne Bradburn | ?? | Project Manager| 21516494@bucks.ac.uk,  bradburntyronne@gmail.com |
+| Jason Huggins | 22021121 | Lead Programmer | 22021121@bucks.ac.uk, jasonhuggins11@outlook.com |
 
 ## Team name: ClutchCoders
 
