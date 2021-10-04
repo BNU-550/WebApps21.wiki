@@ -14,7 +14,7 @@
 | Vincent Assolutissimamente  | ??|  Designer |  |
 | Matt Driver | ?? | Lead Programmer | ?? |
 
-## Thu 9:00-12:00 No Teams as yet!
+## No Teams as yet!
 
 | Name | Student ID | Job Role | Email |
 |------|------------|----------|-------|
