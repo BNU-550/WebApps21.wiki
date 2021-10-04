@@ -15,18 +15,9 @@
 | Atish Appadu   | ??|  Designer | atishappadu01@gmail.com |
 | Izzy Thorpe  | ?? | Lead Programmer | isabelle_thorpe@outlook.com |
 
-## Thu 9:00-12:00 No Teams as yet!
+## No Teams as yet!
 
 | Name | Student ID | Job Role | Email |
 |------|------------|----------|-------|
-| Nilola Yordanov  | 21812898 | 9:00 | 21812898@bucks.ac.uk |
 | Kian Rozblat  | ?? | 9:00 | ??@bucks.ac.uk |
-| Andrei Cruceru  | ?? | 9:00 | ??@bucks.ac.uk |
-| Ben Bricker  | ?? | 9:00 | ??@bucks.ac.uk |
-| Timi Arole  | 21906423 | 9:00 | 21906423@bucks.ac.uk |
-| Jose Gomes  | 22019481 | 9:00 | 22019481@bucks.ac.uk |
-| Yamin Hassan  | ?? | 9:00 | ??@bucks.ac.uk |
-| Leo Juster  | ?? | 9:00 | ??@bucks.ac.uk |
-| Amir Mohamed  | ?? | 9:00 | ??@bucks.ac.uk |
-| Louis Symons  | ?? | 9:00 | ??@bucks.ac.uk |
 | Jack Williams  | ?? | 9:00 | ??@bucks.ac.uk |
