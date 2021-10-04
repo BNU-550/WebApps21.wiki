@@ -15,7 +15,8 @@
 
 ## Team name: ClutchCoders
 
-**Project Manager:** Kate Turton     
-**Project Design:** Vincent Assolutissimamente     
-**Lead Programmer:** Matt Driver     
-
+| Name | Student ID | Job Role | Email |
+|------|------------|----------|-------|
+| Kate Turton | ?? | Project Manager | ?? |
+| Vincent Assolutissimamente  | ??|  Designer |  |
+| Matt Driver | ?? | Lead Programmer | ?? |
