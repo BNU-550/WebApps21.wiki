@@ -13,10 +13,12 @@
 | Dan Hale | 21905680 |  Designer | 21905680@bucks.ac.uk |
 | Jason Huggins | 22021121 | Lead Programmer | jasonhuggins11@outlook.com |
 
-## Team name: ClutchCoders
+## **Team Name:** ClutchCoders
 
 | Name | Student ID | Job Role | Email |
 |------|------------|----------|-------|
 | Kate Turton | ?? | Project Manager | ?? |
 | Vincent Assolutissimamente  | ??|  Designer |  |
 | Matt Driver | ?? | Lead Programmer | ?? |
+
+## Team Name:
