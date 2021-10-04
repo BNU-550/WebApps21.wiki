@@ -21,4 +21,10 @@
 | Vincent Assolutissimamente  | ??|  Designer |  |
 | Matt Driver | ?? | Lead Programmer | ?? |
 
-## Team Name:
+## Team Name: Anonymous
+
+| Name | Student ID | Job Role | Email |
+|------|------------|----------|-------|
+| Kayley Syrett  | ?? | Project Manager | kayleysyrett@yahoo.co.uk |
+| Atish Appadu   | ??|  Designer | atishappadu01@gmail.com |
+| Izzy Thorpe  | ?? | Lead Programmer | isabelle_thorpe@outlook.com |
