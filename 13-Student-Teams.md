@@ -11,21 +11,21 @@
 
 | Name | Student ID | Job Role | Email |
 |------|------------|----------|-------|
-| Kayley Syrett  | ?? | Project Manager | kayleysyrett@yahoo.co.uk |
+| Kayley Syrett  | 22027978 | Project Manager | kayleysyrett@yahoo.co.uk |
 | Atish Appadu   | 22026242 |  Designer | atishappadu01@gmail.com |
-| Izzy Thorpe  | ?? | Lead Programmer | isabelle_thorpe@outlook.com |
+| Izzy Thorpe  | 22031922 | Lead Programmer | isabelle_thorpe@outlook.com |
 
 ## No Teams as yet!
 
 | Name | Student ID | Job Role | Email |
 |------|------------|----------|-------|
-| Kian Rozblat  | ?? | 13:00 | ??@bucks.ac.uk |
+| Kian Rozblat  | 21908377 | 13:00 | 21908377@bucks.ac.uk |
 | Alex Clements  | 21922124 | 13:00 | 21922124@bucks.ac.uk |
-| Brian Ruszkowski  | ?? | 13:00 | ??@bucks.ac.uk |
-| Daniel Grace  | ?? | 13:00 | ??@bucks.ac.uk |
-| Dwayne Wilson  | ?? | 13:00 | ??@bucks.ac.uk |
-| Evan Castro  | ?? | 13:00 | ??@bucks.ac.uk |
-| Georgia Gkegka  | ?? | 13:00 | ??@bucks.ac.uk |
-| Haroon Sadiq  | ?? | 13:00 | ??@bucks.ac.uk |
-| Hassan Nisar  | ?? | 13:00 | ??@bucks.ac.uk |
-| Mauro Nunes  | ?? | 13:00 | ??@bucks.ac.uk |
+| Brian Ruszkowski  | 21717237 | 13:00 | 21717237@bucks.ac.uk |
+| Daniel Grace  | 21909281 | 13:00 | 21909281@bucks.ac.uk |
+| Dwayne Wilson  | 22015674 | 13:00 | 22015674@bucks.ac.uk |
+| Evan Castro  | 22026088 | 13:00 | 22026088@bucks.ac.uk |
+| Georgia Gkegka  | 21800490 | 13:00 | 21800490@bucks.ac.uk |
+| Haroon Sadiq  | 22014598 | 13:00 | 22014598@bucks.ac.uk |
+| Hassan Nisar  | 22011971 | 13:00 | 22011971@bucks.ac.uk |
+| Mauro Nunes  | 21815118 | 13:00 | 21815118@bucks.ac.uk |
