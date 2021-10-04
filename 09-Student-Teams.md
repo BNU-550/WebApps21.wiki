@@ -1,4 +1,4 @@
-# Student Teams 2021
+# Thursday @ 9:00 Student Teams 2021
 ## Team Name: E-Tuition
 | Name | Student ID | Job Role | Email |
 |------|------------|----------|-------|
