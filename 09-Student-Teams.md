@@ -10,7 +10,7 @@
 
 | Name | Student ID | Job Role | Email |
 |------|------------|----------|-------|
-| Kate Turton | ?? | Project Manager | ?? |
+| Kate Turton | 21223812 | Project Manager | 21223812@bucks.ac.uk |
 | Vincent Assolutissimamente  | 21905331 |  Designer | 21905331@bucks.ac.uk  |
 | Matt Driver | 22042882 | Lead Programmer | 22042882@bucks.ac.uk |
 
