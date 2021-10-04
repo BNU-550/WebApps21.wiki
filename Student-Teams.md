@@ -1,14 +1,10 @@
 # Student Teams 2021
 ## Team Name: E-Tuition
-
-**Project Manager:** Brandon Lim-Kee, 21924012    
-**Designer:** Hakeel Khan, 22010960    
-**Lead Programmer:** Mohammed Ahmed, 21915819
-
-**Emails:**
-limkee19@gmail.com; 
-hakeelkhan5@gmail.com;  
-reazssj4@gmail.com 
+| Name | Student ID | Job Role | Email |
+|------|------------|----------|-------|
+| Brandon Lim-Kee | 21924012 |  Project Manager | limkee19@gmail.com |
+| Hakeel Khan | 22010960 | Designer | hakeelkhan5@gmail.com |
+| Mohammed Ahmed | 21915819 | Lead Programmer | reazssj4@gmail.com |
 
 ## **Team Name:** EXPFarmers 
 
