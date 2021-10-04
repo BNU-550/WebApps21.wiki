@@ -12,7 +12,7 @@
 | Name | Student ID | Job Role | Email |
 |------|------------|----------|-------|
 | Kayley Syrett  | ?? | Project Manager | kayleysyrett@yahoo.co.uk |
-| Atish Appadu   | ??|  Designer | atishappadu01@gmail.com |
+| Atish Appadu   | 22026242 |  Designer | atishappadu01@gmail.com |
 | Izzy Thorpe  | ?? | Lead Programmer | isabelle_thorpe@outlook.com |
 
 ## No Teams as yet!
@@ -20,7 +20,7 @@
 | Name | Student ID | Job Role | Email |
 |------|------------|----------|-------|
 | Kian Rozblat  | ?? | 13:00 | ??@bucks.ac.uk |
-| Alex Clements  | ?? | 13:00 | ??@bucks.ac.uk |
+| Alex Clements  | 21922124 | 13:00 | 21922124@bucks.ac.uk |
 | Brian Ruszkowski  | ?? | 13:00 | ??@bucks.ac.uk |
 | Daniel Grace  | ?? | 13:00 | ??@bucks.ac.uk |
 | Dwayne Wilson  | ?? | 13:00 | ??@bucks.ac.uk |
