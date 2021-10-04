@@ -7,7 +7,7 @@
 | Dan Hale | 21905680 |  Designer | 
 | Jason Huggins | 22021121 | Lead Programmer | 
 
-## Team Name: Anonymous
+## Team Name: Anonymous 1
 
 | Name | Student ID | Job Role | 
 |------|------------|----------|
@@ -15,7 +15,7 @@
 | Atish Appadu   | 22026242 |  Designer | 
 | Izzy Thorpe  | 22031922 | Lead Programmer | 
 
-## Team Name: Anonymous
+## Team Name: Anonymous 2
 
 | Name | Student ID | Job Role | 
 |------|------------|----------|
