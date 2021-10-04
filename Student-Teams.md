@@ -9,9 +9,9 @@
 ## **Team Name:** EXPFarmers 
 | Name | Student ID | Job Role | Email |
 |------|------------|----------|-------|
+| Tyronne Bradburn | 21516494 | Project Manager | bradburntyronne@gmail.com |
 | Dan Hale | 21905680 |  Designer | 21905680@bucks.ac.uk |
-| Tyronne Bradburn | ?? | Project Manager| 21516494@bucks.ac.uk,  bradburntyronne@gmail.com |
-| Jason Huggins | 22021121 | Lead Programmer | 22021121@bucks.ac.uk, jasonhuggins11@outlook.com |
+| Jason Huggins | 22021121 | Lead Programmer | jasonhuggins11@outlook.com |
 
 ## Team name: ClutchCoders
 
