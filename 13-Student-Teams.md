@@ -15,13 +15,13 @@
 | Atish Appadu   | 22026242 |  Designer | 
 | Izzy Thorpe  | 22031922 | Lead Programmer | 
 
-## Team Name: Anonymous 2
+## Team Name: BlockBusters
 
 | Name | Student ID | Job Role | 
 |------|------------|----------|
-| Mauro Nunes  | 22027978 | ?? | 
-| Haroon Sadiq   | 22026242 |  ?? | 
-| Hassan Nisar  | 22031922 | ?? |
+| Hassan Nisar  | 22031922 | Project Manager |
+| Mauro Nunes  | 22027978 | Designer | 
+| Haroon Sadiq   | 22026242 |  Lead Programmer | 
 
 ## No Teams as yet!
 
