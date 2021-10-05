@@ -7,7 +7,7 @@
 | Dan Hale | 21905680 |  Designer | 
 | Jason Huggins | 22021121 | Lead Programmer | 
 
-## Team Name: Bye Me
+## Team Name: Byte Me
 
 | Name | Student ID | Job Role | 
 |------|------------|----------|
