@@ -23,11 +23,15 @@
 | Mauro Nunes  |  | Designer | 
 | Haroon Sadiq   |  |  Lead Programmer | 
 
+## Team Name: Anonymous
+
 | Name | Student ID | Job Role | 
 |------|------------|----------|
 | Kian Rozblat  |  | Project Manager |
 | Jack Walker  |  | Designer | 
 | ??   |  |  Lead Programmer | 
+
+## Team Name: Coffee Lovers
 
 | Name | Student ID | Job Role | 
 |------|------------|----------|
