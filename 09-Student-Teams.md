@@ -2,17 +2,17 @@
 ## Team Name: E-Tuition
 | Name | Student ID | Job Role | 
 |------|------------|----------|
-| Brandon Lim-Kee | 21924012 |  Project Manager | 
-| Hakeel Khan | 22010960 | Designer | 
-| Mohammed Ahmed | 21915819 | Lead Programmer | 
+| Brandon Lim-Kee |  |  Project Manager | 
+| Hakeel Khan |  | Designer | 
+| Mohammed Ahmed |  | Lead Programmer | 
 
 ## **Team Name:** ClutchCoders
 
 | Name | Student ID | Job Role | 
 |------|------------|----------|
-| Kate Turton | 21223812 | Project Manager | 
-| Vincent Assolutissimamente  | 21905331 |  Designer | 
-| Matt Driver | 22042882 | Lead Programmer | 
+| Kate Turton |  | Project Manager | 
+| Vincent Assolutissimamente  |  |  Designer | 
+| Matt Driver |  | Lead Programmer | 
 
 ## **Team Name:** WebDivs
 
@@ -34,30 +34,18 @@
 
 | Name | Student ID | Job Role | 
 |------|------------|----------|
-| Nikola | ?? | Project Manager | 
-| Louis | ?? |  Designer | 
-Ben Bricker
+| Nikola Georgiev | ?? | Project Manager | 
+| Louis Symons | ?? |  Designer | 
+| Ben Bricker | | Lead Programmer |
 
 ## **Team Name:** WebDivs
 
 | Name | Student ID | Job Role | 
 |------|------------|----------|
-| Yamin | ?? | Project Manager | 
-| Leo | ?? |  Designer | 
-| Andrei | ?? | Lead Programmer | 
-## **Team Name:** WebDivs
+| Yamin Hassan | ?? | Project Manager | 
+| Leo Juster | ?? |  Designer | 
+| Andrei Cruceru | ?? | Lead Programmer | 
 
-| Name | Student ID | Job Role | 
-|------|------------|----------|
-| Yamin | ?? | Project Manager | 
-| Leo | ?? |  Designer | 
-| Andrei | ?? | Lead Programmer | 
-| ?? | ?? | Lead Programmer | 
-
-## No Teams as yet!
-
-| Name | Student ID | Job Role | 
-|------|------------|----------|
  
 
  
