@@ -19,8 +19,8 @@
 
 | Name | Student ID | Job Role | 
 |------|------------|----------|
-| Hassan Nisar  | 22031922 | Project Manager |
-| Mauro Nunes  | 22027978 | Designer | 
+| Hassan Nisar  | 22011971 | Project Manager |
+| Mauro Nunes  | 21815118 | Designer | 
 | Haroon Sadiq   | 22026242 |  Lead Programmer | 
 
 ## No Teams as yet!
