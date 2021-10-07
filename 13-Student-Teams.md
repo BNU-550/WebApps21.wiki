@@ -29,12 +29,15 @@
 | Jack Walker  |  | Designer | 
 | ??   |  |  Lead Programmer | 
 
+| Name | Student ID | Job Role | 
+|------|------------|----------|
+| Evan Castro  |  | Project Manager |
+| Georgia Ggetka  |  | Designer | 
+| Daniel Grace   |  |  Lead Programmer | 
+
 ## No Teams as yet!
 
 | Name | Student ID | Job Role |
 |------|------------|----------|
 | Alex Clements  |  | 13:00 | 
 | Brian Ruszkowski  |  | 13:00 | 
-| Daniel Grace  |  | 13:00 |
-| Evan Castro  |  | 13:00 | 
-| Georgia Gkegka  | | 13:00 | 
