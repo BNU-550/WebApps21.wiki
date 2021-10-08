@@ -39,7 +39,7 @@
 | Georgia Ggetka  |  | Designer | 
 | Daniel Grace   |  |  Lead Programmer | 
 
-## No Teams as yet!
+## Team Name: BAD-Coders
 
 | Name | Student ID | Job Role |
 |------|------------|----------|
