@@ -70,7 +70,7 @@ Screenshot your code and working UI where appropriate
 [INSERT A LINK TO YOUR GITHUB CODE HERE]
 [INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
 
-Question 5 (1 mark)
+## Question 5 (1 mark)
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
