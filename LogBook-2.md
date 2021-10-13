@@ -26,10 +26,10 @@ Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
 ASP.NET Core 5.0 MVC Movies Tutorial
 
 Provide suitable evidence in the form of screenshots that you have:
-1.	Created an MVC App
-2.	Added and model
-3.      Scaffolded a model
-4.	Added your three favourite movies
+1. Created an MVC App
+2. Added and model
+3. Scaffolded a model
+4. Added your three favourite movies
 
 Screenshot your code and working UI where appropriate
 
@@ -43,10 +43,10 @@ Complete Step 1 of the ASP.NET Core Razor Pages tutorial here:
 ASP.NET Core 5.0 Razor Pages Contoso Tutorial 
 
 Provide suitable evidence in the form of screenshots that you have:
-5.	Successfully setup the ASP.NET core web app
-6.	Configured a model
-7.	Scaffolded the model 
-8.	Initialised a database and seeded the database with test data where the first five student names are people you know.
+5. Successfully setup the ASP.NET core web app
+6. Configured a model
+7. Scaffolded the model 
+8. Initialised a database and seeded the database with test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
@@ -60,10 +60,10 @@ Complete Step 1 of the ASP.NET Core MVC Contoso tutorial here:
 ASP.NET Core 5.0 MVC Contoso Tutorial 
 
 Provide suitable evidence in the form of screenshots that you have:
-5.	Successfully setup the ASP.NET core web app
-6.	Configured a model
-7.	Scaffolded the model 
-8.	Initialised a database and seeded the database with test data where the first five student names are people you know.
+5. Successfully setup the ASP.NET core web app
+6. Configured a model
+7. Scaffolded the model 
+8. Initialised a database and seeded the database with test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
@@ -80,9 +80,9 @@ Explain one benefit of using the Entity Framework (EF) approach instead of direc
 ## Question 6 (6 marks)
 
 Research the following concepts and explain in your own words what they are and how they differ from each other 
--	Database First
--	Model First
--	Code First
+- Database First
+- Model First
+- Code First
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
 [INSERT ANSWER HERE]
