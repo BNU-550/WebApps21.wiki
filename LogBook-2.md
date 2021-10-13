@@ -8,10 +8,10 @@ ASP.NET Core 5.0 Razor Pages Movies Tutorial
 
 Provide suitable evidence in the form of screenshots that you have:
 
-1.	Successfully created a Razor Pages App
-2.	Added a model
-3.	Scaffolded the model 
-4.	Added your 3 favourite movies
+1. Successfully created a Razor Pages App
+2. Added a model
+3. Scaffolded the model 
+4. Added your 3 favourite movies
 
 Screenshot your code and working UI where appropriate
 
@@ -46,7 +46,9 @@ Provide suitable evidence in the form of screenshots that you have:
 5. Successfully setup the ASP.NET core web app
 6. Configured a model
 7. Scaffolded the model 
-8. Initialised a database and seeded the database with test data where the first five student names are people you know.
+8. Initialised a database and seeded the database
+
+Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
@@ -63,7 +65,9 @@ Provide suitable evidence in the form of screenshots that you have:
 5. Successfully setup the ASP.NET core web app
 6. Configured a model
 7. Scaffolded the model 
-8. Initialised a database and seeded the database with test data where the first five student names are people you know.
+8. Initialised a database and seeded the database 
+
+Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
@@ -76,13 +80,13 @@ Explain one benefit of using the Entity Framework (EF) approach instead of direc
 
 [INSERT ANSWER HERE]
 
-
 ## Question 6 (6 marks)
 
 Research the following concepts and explain in your own words what they are and how they differ from each other 
 - Database First
 - Model First
 - Code First
+
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
 [INSERT ANSWER HERE]
