@@ -18,9 +18,9 @@
 
 | Name | Student ID | Job Role | 
 |------|------------|----------|
-| Yamin | ?? | Project Manager | 
-| Leo | ?? |  Designer | 
-| Andrei | ?? | Lead Programmer | 
+| Yamin Hassan | ?? | Project Manager | 
+| Leo Juster | ?? |  Designer | 
+| Andrei Cruceru | ?? | Lead Programmer | 
 
 ## **Team Name:** Anonymous
 
