@@ -26,9 +26,9 @@
 
 | Name | Student ID | Job Role | 
 |------|------------|----------|
-| Amir | ?? | Project Manager | 
-| Jose | ?? |  Designer | 
-| Timi | ?? | Lead Programmer | 
+| Amir Mohamed | ?? | Project Manager | 
+| Jose Gomes | ?? |  Designer | 
+| Timi Arole | ?? | Lead Programmer | 
 
 ## **Team Name:** Anonymous
 
@@ -38,13 +38,7 @@
 | Louis Symons | ?? |  Designer | 
 | Ben Bricker | | Lead Programmer |
 
-## **Team Name:** WebDivs
 
-| Name | Student ID | Job Role | 
-|------|------------|----------|
-| Yamin Hassan | ?? | Project Manager | 
-| Leo Juster | ?? |  Designer | 
-| Andrei Cruceru | ?? | Lead Programmer | 
 
  
 
