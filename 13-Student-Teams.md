@@ -29,7 +29,7 @@
 |------|------------|----------|
 | Kian Rozblat  |  | Project Manager |
 | Jack Walker  |  | Designer | 
-| ??   |  |  Lead Programmer | 
+| Brian Ruszkowski  |  |  Lead Programmer | 
 
 ## Team Name: Coffee Lovers
 
@@ -44,5 +44,4 @@
 | Name | Student ID | Job Role |
 |------|------------|----------|
 | Alex Clements  |  | 13:00 | 
-| Brian Ruszkowski  |  | 13:00 | 
 | Dwayne Wilson | | 13:00 |
