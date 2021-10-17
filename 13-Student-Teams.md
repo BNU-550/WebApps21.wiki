@@ -1,49 +1,49 @@
 # Student Teams 2021
 
 ## **Team Name:** EXPFarmers 
-| Name | Student ID | Job Role | 
+| Name | Attendance  | Job Role | 
 |------|------------|----------|
-| Tyronne Bradburn |  | Project Manager | 
-| Dan Hale |  |  Designer | 
-| Jason Huggins |  | Lead Programmer | 
+| Tyronne Bradburn | 3 | Project Manager | 
+| Dan Hale | 2 |  Designer | 
+| Jason Huggins | 3 | Lead Programmer | 
 
 ## Team Name: Byte Me
 
-| Name | Student ID | Job Role | 
+| Name | Attendance  | Job Role | 
 |------|------------|----------|
-| Kayley Syrett  |  | Project Manager | 
-| Atish Appadu   |  |  Designer | 
-| Izzy Thorpe  |  | Lead Programmer | 
+| Kayley Syrett  | 3 | Project Manager | 
+| Atish Appadu   | 3 |  Designer | 
+| Izzy Thorpe  | 3 | Lead Programmer | 
 
 ## Team Name: BlockBusters
 
-| Name | Student ID | Job Role | 
+| Name | Attendance  | Job Role | 
 |------|------------|----------|
-| Hassan Nisar  |  | Project Manager |
-| Mauro Nunes  |  | Designer | 
-| Haroon Sadiq   |  |  Lead Programmer | 
+| Hassan Nisar  | 3 | Project Manager |
+| Mauro Nunes  |  2 | Designer | 
+| Haroon Sadiq   | 1 |  Lead Programmer | 
 
 ## Team Name: Anonymous
 
-| Name | Student ID | Job Role | 
+| Name | Attendance | Job Role | 
 |------|------------|----------|
-| Kian Rozblat  |  | Project Manager |
-| Jack Williams  |  | Designer | 
-| Brian Ruszkowski  |  |  Lead Programmer | 
+| Kian Rozblat  | 3 | Project Manager |
+| Jack Williams  | 2 | Designer | 
+| Brian Ruszkowski  | 2 |  Lead Programmer | 
 
 ## Team Name: Coffee Lovers
 
-| Name | Student ID | Job Role | 
+| Name | Attendance | Job Role | 
 |------|------------|----------|
-| Evan Castro  |  | Project Manager |
-| Georgia Ggetka  |  | Designer | 
-| Daniel Grace   |  |  Lead Programmer | 
+| Evan Castro  | 3 | Project Manager |
+| Georgia Ggetka  | 2 | Designer | 
+| Daniel Grace   |  2|  Lead Programmer | 
 
 ## Team Name: No Team
 
-| Name | Student ID | Job Role |
+| Name | Attendance | Job Role |
 |------|------------|----------|
-| Alex Clements  |  | 13:00 | 
-| Dwayne Wilson | | 13:00 |
-| Yousef Abobaker | | 13:00 |
-| George Longhurst | | 13:00 |
+| Alex Clements  | 0 | 13:00 | 
+| Dwayne Wilson | 1 | 13:00 |
+| Yousef Abobaker | 0 | 13:00 |
+| George Longhurst | 0 | 13:00 |
