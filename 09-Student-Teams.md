@@ -17,7 +17,7 @@
 ## **Team Name:** WebDivs
 
 | Name | Attendance  | Job Role | 
-|------|------------|----------|
+|------|:-----------:|----------|
 | Yamin Hassan | 3 | Project Manager | 
 | Leo Juster | 3 |  Designer | 
 | Andrei Cruceru | 3 | Lead Programmer | 
@@ -25,7 +25,7 @@
 ## **Team Name:** Anonymous
 
 | Name | Attendance  | Job Role | 
-|------|------------|----------|
+|------|:------------:|----------|
 | Amir Mohamed | 3 | Project Manager | 
 | Jose Gomes | 1? |  Designer | 
 | Timi Arole | 0 | Lead Programmer | 
@@ -33,7 +33,7 @@
 ## **Team Name:** Anonymous
 
 | Name | Attendance  | Job Role | 
-|------|------------|----------|
+|------|:-----------:|----------|
 | Nikola Georgiev | 2 | Project Manager | 
 | Louis Symons | 2 |  Designer | 
 | Ben Bricker | 0 | Lead Programmer |
