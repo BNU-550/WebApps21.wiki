@@ -1,42 +1,42 @@
 # Thursday @ 9:00 Student Teams 2021
 ## Team Name: E-Tuition
-| Name | Student ID | Job Role | 
-|------|------------|----------|
-| Brandon Lim-Kee |  |  Project Manager | 
-| Hakeel Khan |  | Designer | 
-| Mohammed Ahmed |  | Lead Programmer | 
+| Name | Attendance  | Job Role | 
+|------|:-----------:|----------|
+| Brandon Lim-Kee | 3 |  Project Manager | 
+| Hakeel Khan | 3 | Designer | 
+| Mohammed Ahmed | 3 | Lead Programmer | 
 
 ## **Team Name:** ClutchCoders
 
-| Name | Student ID | Job Role | 
-|------|------------|----------|
-| Kate Turton |  | Project Manager | 
-| Vincent Assolutissimamente  |  |  Designer | 
-| Matt Driver |  | Lead Programmer | 
+| Name | Attendance  | Job Role | 
+|------|:-----------:|----------|
+| Kate Turton | 3 | Project Manager | 
+| Vincent Assolutissimamente  | 3 |  Designer | 
+| Matt Driver | 1? | Lead Programmer | 
 
 ## **Team Name:** WebDivs
 
-| Name | Student ID | Job Role | 
+| Name | Attendance  | Job Role | 
 |------|------------|----------|
-| Yamin Hassan | ?? | Project Manager | 
-| Leo Juster | ?? |  Designer | 
-| Andrei Cruceru | ?? | Lead Programmer | 
+| Yamin Hassan | 3 | Project Manager | 
+| Leo Juster | 3 |  Designer | 
+| Andrei Cruceru | 3 | Lead Programmer | 
 
 ## **Team Name:** Anonymous
 
-| Name | Student ID | Job Role | 
+| Name | Attendance  | Job Role | 
 |------|------------|----------|
-| Amir Mohamed | ?? | Project Manager | 
-| Jose Gomes | ?? |  Designer | 
-| Timi Arole | ?? | Lead Programmer | 
+| Amir Mohamed | 3 | Project Manager | 
+| Jose Gomes | 1? |  Designer | 
+| Timi Arole | 0 | Lead Programmer | 
 
 ## **Team Name:** Anonymous
 
-| Name | Student ID | Job Role | 
+| Name | Attendance  | Job Role | 
 |------|------------|----------|
-| Nikola Georgiev | ?? | Project Manager | 
-| Louis Symons | ?? |  Designer | 
-| Ben Bricker | | Lead Programmer |
+| Nikola Georgiev | 2 | Project Manager | 
+| Louis Symons | 2 |  Designer | 
+| Ben Bricker | 0 | Lead Programmer |
 
 
 
