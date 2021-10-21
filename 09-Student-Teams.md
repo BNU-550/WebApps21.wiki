@@ -12,7 +12,7 @@
 |------|:-----------:|----------|
 | Kate Turton | 3 | Project Manager | 
 | Vincent Assolutissimamente  | 3 |  Designer | 
-| Matt Driver | 1? | Lead Programmer | 
+| Matt Driver | 3 | Lead Programmer | 
 
 ## **Team Name:** WebDivs
 
@@ -22,13 +22,13 @@
 | Leo Juster | 3 |  Designer | 
 | Andrei Cruceru | 3 | Lead Programmer | 
 
-## **Team Name:** Anonymous
+## **Team Name:** Mandem
 
 | Name | Attendance  | Job Role | 
 |------|:------------:|----------|
 | Amir Mohamed | 3 | Project Manager | 
-| Jose Gomes | 1? |  Designer | 
-| Timi Arole | 0 | Lead Programmer | 
+| Jose Gomes | 2 |  Designer | 
+| Timi Arole | 1 | Lead Programmer | 
 
 ## **Team Name:** Anonymous
 
