@@ -10,10 +10,10 @@ team project.
 
 ## Assessment CW2a
 
-1. LogBook 1
-2. LogBook 2
+1. [LogBook 1](https://github.com/BNU-550/WebApps21/wiki/LogBook-1)
+2. [LogBook 2](https://github.com/BNU-550/WebApps21/wiki/LogBook-2)
 3. LogBook 3
-4. LogBook 4
+4. [LogBook 4](https://github.com/BNU-550/WebApps21/wiki/LogBook-4)
 5. LogBook 5
 
 
