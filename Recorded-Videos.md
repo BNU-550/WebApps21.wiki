@@ -3,7 +3,7 @@
 This page contains some useful face-to-face lesson or online session recordings
 ## Week 2
 * [ERD Diagrams and Database Design](https://youtu.be/83jp3E97udA)     
-* [ASP-Razor-CurrencyConverter)](https://youtu.be/T_bAsrZKwRU)    
+* [ASP-Razor-CurrencyConverter](https://youtu.be/T_bAsrZKwRU)    
 
 ## Week 3
 * [ASP-Razor-Movies Demonstration](https://youtu.be/tV4HuRvMCzI)
