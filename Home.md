@@ -20,9 +20,15 @@ team project.
 
 ## CW1 Mark Scheme
 
-| Project Deliverable  | Max Mark |
-| -------------------- |:----:|
-| Project Background   | 10  |
-| Feature List         | 10  |
+| Project Deliverable  | Minimum | Max Mark |
+| -------------------- |---------|:----:|
+| Project Background   | 250 Words | 10  |
+| Feature List         | 10 Features | 10  |
+| Use Case Diagrams    | 10 Use cases | 20  |
+| Use Case Documentation  | 6 Documented | 10  |
+| ERD Diagrams         | 5 Entities | 20  |
+| Class Diagrams       | 5 Classes | 10  |
+| UI Designs (wireframes)  | 6 Pages/Views |  10  |
+| Extra Designs        | 0 Designs | 10  |
 
 
