@@ -8,7 +8,7 @@ team project.
 
 1. [Teams Thursday 9:00 to 12:00](https://github.com/BNU-550/WebApps21/wiki/09-Student-Teams)
 2. [Teams Thursday 13:00 to 16:00](https://github.com/BNU-550/WebApps21/wiki/13-Student-Teams)
-3. [Marking Scheme](https://github.com/BNU-550/WebApps21/wiki/CW1-Marking)
+3. [CW1 Marking Scheme](https://github.com/BNU-550/WebApps21/wiki/CW1-Marking)
 
 ## Assessment CW2a
 
