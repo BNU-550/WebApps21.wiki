@@ -27,8 +27,8 @@
 | Name | Attendance  | Job Role | 
 |------|:------------:|----------|
 | Amir Mohamed | 3 | Project Manager | 
-| Jose Gomes | 2 |  Designer | 
-| Timi Arole | 1 | Lead Programmer | 
+| Jose Gomes | 3 |  Designer | 
+| Timi Arole | 3 | Lead Programmer | 
 
 ## **Team Name:** Anonymous
 
