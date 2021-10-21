@@ -29,6 +29,6 @@ team project.
 | ERD Diagrams         | 5 Entities | 20  |
 | Class Diagrams       | 5 Classes | 10  |
 | UI Designs (wireframes)  | 6 Pages/Views |  10  |
-| Extra Designs        | 0 Designs | 10  |
+| Extra Designs        | 2 Designs | 10  |
 
 
