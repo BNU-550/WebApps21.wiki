@@ -18,7 +18,7 @@ team project.
 4. [LogBook 4](https://github.com/BNU-550/WebApps21/wiki/LogBook-4)
 5. LogBook 5
 
-## CW1 Mark Scheme
+## CW1 Mark Scheme (100%)
 
 | Project Deliverable  | Minimum | Max Mark |
 | -------------------- |---------|:----:|
