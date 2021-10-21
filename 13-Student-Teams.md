@@ -37,7 +37,7 @@
 |------|:----------:|----------|
 | Evan Castro  | 3 | Project Manager |
 | Georgia Ggetka  | 2 | Designer | 
-| Daniel Grace   |  2|  Lead Programmer | 
+| Daniel Grace   |  3 |  Lead Programmer | 
 
 ## Team Name: No Team
 
