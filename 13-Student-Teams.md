@@ -20,8 +20,8 @@
 | Name | Attendance | Job Role | 
 |------|:-----------:|----------|
 | Hassan Nisar  | 3 | Project Manager |
-| Mauro Nunes  |  2 | Designer | 
-| Haroon Sadiq   | 1 |  Lead Programmer | 
+| Mauro Nunes  |  3 | Designer | 
+| Haroon Sadiq   | 3 |  Lead Programmer | 
 
 ## Team Name: Anonymous
 
