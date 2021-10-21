@@ -19,5 +19,10 @@ team project.
 5. LogBook 5
 
 ## CW1 Mark Scheme
-|
+
+| Project Deliverable  | Max Mark |
+| -------------------- |:----:|
+| Project Background   | 10  |
+| Feature List         | 10  |
+
 
