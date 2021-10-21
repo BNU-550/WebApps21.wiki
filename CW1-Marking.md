@@ -1,5 +1,16 @@
 # CW1 Project Design Marking
+## CW1 Mark Scheme (100%)
 
+| Project Deliverable  | Minimum | Max Mark |
+| -------------------- |---------|:----:|
+| Project Background   | 250 Words | 10  |
+| Feature List         | 10 Features | 10  |
+| Use Case Diagrams    | 10 Use cases | 20  |
+| Use Case Documentation  | 6 Documented | 10  |
+| ERD Diagrams         | 5 Entities | 20  |
+| Class Diagrams       | 5 Classes | 10  |
+| UI Designs (wireframes)  | 6 Pages/Views |  10  |
+| Extra Designs        | 2 Designs | 10  |
 ## Engagement Reduction
 Each team must hold one meeting in class or online each week.
 If a team member is absent for some weeks the following marks reduction may apply
