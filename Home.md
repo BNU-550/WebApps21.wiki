@@ -6,8 +6,8 @@ team project.
 
 ## Assessment CW1 Project Design
 
-1. Teams Thursday 9:00 to 12:00
-2. Teams Thursday 13:00 to 16:00
+1. [Teams Thursday 9:00 to 12:00](https://github.com/BNU-550/WebApps21/wiki/09-Student-Teams)
+2. [Teams Thursday 13:00 to 16:00]()
 3. [Marking Scheme](https://github.com/BNU-550/WebApps21/wiki/CW1-Marking)
 
 ## Assessment CW2a
