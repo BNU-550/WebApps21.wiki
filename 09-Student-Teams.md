@@ -5,6 +5,7 @@
 | Brandon Lim-Kee | 3 |  Project Manager | 
 | Hakeel Khan | 3 | Designer | 
 | Mohammed Ahmed | 3 | Lead Programmer | 
+| Leo Juster | 3 |  Designer | 
 
 ## **Team Name:** ClutchCoders
 
@@ -15,12 +16,6 @@
 | Matt Driver | 3 | Lead Programmer | 
 
 ## **Team Name:** WebDivs
-
-| Name | Attendance  | Job Role | 
-|------|:-----------:|----------|
-| Yamin Hassan | 3 | Project Manager | 
-| Leo Juster | 3 |  Designer | 
-| Andrei Cruceru | 3 | Lead Programmer | 
 
 ## **Team Name:** Mandem
 
