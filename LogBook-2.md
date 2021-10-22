@@ -23,7 +23,7 @@ Screenshot your code and working UI where appropriate
 
 Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
 
-ASP.NET Core 5.0 MVC Movies Tutorial
+[ASP.NET Core 5.0 MVC Movies Tutorial](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/first-mvc-app/start-mvc?view=aspnetcore-5.0&tabs=visual-studio)
 
 Provide suitable evidence in the form of screenshots that you have:
 1. Created an MVC App
