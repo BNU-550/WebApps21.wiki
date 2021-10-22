@@ -4,7 +4,8 @@
 
 Complete Step 1-3 of the ASP.NET Core Razor Pages Movies tutorial here:
 
-[ASP.NET Core 5.0 Razor Pages Movies Tutorial](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/razor-pages/?view=aspnetcore-5.0)
+[ASP.NET Core 5.0 Razor Pages Movies Tutorial](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/razor-pages/?view=aspnetcore-5.0)     
+[GitHub Classroom Repository Link](https://classroom.github.com/a/Q4VLQ4bn)
 
 Provide suitable evidence in the form of screenshots that you have:
 
