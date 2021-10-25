@@ -11,3 +11,7 @@ This page contains some useful face-to-face lesson or online session recordings
 ## Week 4 Thursday
 * [Using Visual Paradigm for Use Case Descriptions and Reports](https://youtu.be/BJnJydCsKrY)    
 * [ASP-MVC-Movies Demonstration in Class](https://youtu.be/f9mCTFunyeo)
+
+## Week 5
+* [ASP-Razor-Contoso Demonstration Stage 1]()     
+* [ASP-MVC-Contoso Demonstration Stage 1]()
