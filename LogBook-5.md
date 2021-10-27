@@ -1,6 +1,6 @@
 # ASP.Net Web Applications
 
-## Task 1 (10 marks) – Tutorial Work
+## Task 1 (18 marks) – Tutorial Work
 
 Complete the steps outlined on the ASP.NET Razor Pages tutorial – steps 4-5:
 
