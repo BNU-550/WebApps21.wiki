@@ -25,12 +25,19 @@
 | Jose Gomes | 3 |  Designer | 
 | Timi Arole | 3 | Lead Programmer | 
 
-## **Team Name:** Anonymous
+## **No Team**
 
 | Name | Attendance  | Job Role | 
 |------|:-----------:|----------|
 | Nikola Georgiev | 2 | Project Manager | 
+
+
+| Name | Attendance  | Job Role | 
+|------|:-----------:|----------|
 | Louis Symons | 2 |  Designer | 
+
+| Name | Attendance  | Job Role | 
+|------|:-----------:|----------|
 | Ben Bricker | 0 | Lead Programmer |
 
 
