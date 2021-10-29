@@ -15,7 +15,6 @@
 | Vincent Assolutissimamente  | 3 |  Designer | 
 | Matt Driver | 3 | Lead Programmer | 
 
-## **Team Name:** WebDivs
 
 ## **Team Name:** Mandem
 
