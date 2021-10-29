@@ -5,3 +5,5 @@ This page contains some useful face-to-face lesson or online session recordings
 [Your First Simple Razor Pages Project (Currency Converter)](https://youtu.be/T_bAsrZKwRU)    
 
 [A face-to-face lesson on ERD Diagrams and Database Design](https://youtu.be/83jp3E97udA)
+
+[Week 5 What is in LogBooks 1 - 5 and the Project Design](https://youtu.be/bRMkyw3SQBg)
