@@ -11,9 +11,9 @@
 
 | Name | Attendance | Job Role | 
 |------|:-----------:|----------|
-| Kayley Syrett  | 3 | Project Manager | 
-| Atish Appadu   | 3 |  Designer | 
-| Izzy Thorpe  | 3 | Lead Programmer | 
+| Kayley Syrett  | 5 | Project Manager | 
+| Atish Appadu   | 5 |  Designer | 
+| Izzy Thorpe  | 5 | Lead Programmer | 
 
 ## Team Name: BlockBusters
 
