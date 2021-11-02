@@ -23,7 +23,7 @@
 | Mauro Nunes  |  3 | Designer | 
 | Haroon Sadiq   | 3 |  Lead Programmer | 
 
-## Team Name: Anonymous
+## Team Name: Bad Coders
 
 | Name | Attendance | Job Role | 
 |------|:----------:|----------|
