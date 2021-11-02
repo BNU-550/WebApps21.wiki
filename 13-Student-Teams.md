@@ -27,8 +27,8 @@
 
 | Name | Attendance | Job Role | 
 |------|:----------:|----------|
-| Kian Rozblat  | 3 | Project Manager |
-| Alex Clements  | 0 | ?? | 
+| Kian Rozblat  | 4 | Project Manager |
+| Alex Clements  | 1 | ?? | 
 | Jack Williams  | 3 | Designer | 
 | Brian Ruszkowski  | 4 |  Lead Programmer | 
 
