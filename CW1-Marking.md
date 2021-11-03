@@ -7,8 +7,8 @@
 | Feature List         | 10 Features | 10  |
 | Use Case Diagrams    | 10 Use cases | 20  |
 | Use Case Documentation  | 6 Documented | 10  |
-| ERD Diagrams         | 5 Entities | 20  |
-| Class Diagrams       | 5 Classes | 10  |
+| ERD Diagrams         | 6 Entities | 20  |
+| Class Diagrams       | 6 Classes | 10  |
 | UI Designs (wireframes)  | 6 Pages/Views |  10  |
 | Extra Designs        | 2 Designs | 10  |
 ## Engagement Reduction
