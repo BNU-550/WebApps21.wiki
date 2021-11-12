@@ -3,11 +3,14 @@
 
 | Project Deliverable  | Marked By | Max Mark |
 | -------------------- |---------|:----:|
+| Updated Background & Changes   | Tutor | 5  |
 | Updated Feature List    | Tutor | 5  |
 | Updated Use Case Diagrams    | Tutor | 5 |
 | Updated ERD Diagrams         | Tutor | 5  |
+| Project Testing | Tutor |  10 |
+| Technical Report | Tutor | 10 |
 | Feature Demonstration     | Tutor | 25  |
-| Feature Demonstration  | Students |  20  |
+| Feature Demonstration  | Students |  25  |
 | Feature Demonstration  | Team | 10  |
 
 ## Engagement Reduction
