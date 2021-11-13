@@ -17,7 +17,7 @@ This page contains some useful face-to-face lesson or online session recordings
 * [ASP-MVC-Contoso Demonstration Stage 1](https://youtu.be/vPUGZELyy9c)
 
 ## Week 6
-* [Contoso Part 2: Using related data in a Details page (razor and mvc)](https://youtu.be/vdXzMydqIz0)
+* [Contoso Stage 2: Using related data in a Details page (razor and mvc)](https://youtu.be/vdXzMydqIz0)
 
 ## Week 8
 * [MVC Contoso Stage 3 Sorting, Searching...](https://youtu.be/vCfeG6q8-Y8)
