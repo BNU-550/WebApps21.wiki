@@ -9,9 +9,9 @@
 | Updated ERD Diagrams         | Tutor | 5  |
 | Project Testing | Tutor |  10 |
 | Technical Report | Tutor | 10 |
-| Feature Demonstration     | Tutor | 20  |
-| Feature Demonstration  | Students |  20  |
-| Feature Demonstration  | Team | 10  |
+| Feature Demonstration Mark  | Tutor | 20  |
+| Feature Demonstration Mark | Students |  20  |
+| Feature Demonstration Mark | Team | 10  |
 | Team Evaluation  | Team | 10  |
 
 
