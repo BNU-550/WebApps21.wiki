@@ -9,9 +9,11 @@
 | Updated ERD Diagrams         | Tutor | 5  |
 | Project Testing | Tutor |  10 |
 | Technical Report | Tutor | 10 |
-| Feature Demonstration     | Tutor | 25  |
-| Feature Demonstration  | Students |  25  |
+| Feature Demonstration     | Tutor | 20  |
+| Feature Demonstration  | Students |  20  |
 | Feature Demonstration  | Team | 10  |
+| Team Evaluation  | Team | 10  |
+
 
 ## Engagement Reduction
 Each team must hold one meeting in class or online each week.
