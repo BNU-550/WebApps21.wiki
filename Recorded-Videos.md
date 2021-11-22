@@ -20,4 +20,5 @@ This page contains some useful face-to-face lesson or online session recordings
 * [Contoso Stage 2: Using related data in a Details page (razor and mvc)](https://youtu.be/vdXzMydqIz0)
 
 ## Week 8
-* [MVC Contoso Stage 3 Sorting, Searching...](https://youtu.be/vCfeG6q8-Y8)
+* [MVC Contoso Stage 3 Sorting, Searching...](https://youtu.be/vCfeG6q8-Y8)      
+* [Razor Contoso Stage 3 Sorting, Searching...](https://youtu.be/e_LBbWI8qSM)
