@@ -22,3 +22,6 @@ This page contains some useful face-to-face lesson or online session recordings
 ## Week 8
 * [MVC Contoso Stage 3 Sorting, Searching...](https://youtu.be/vCfeG6q8-Y8)      
 * [Razor Contoso Stage 3 Sorting, Searching...](https://youtu.be/e_LBbWI8qSM)
+
+## Week 9
+* [LogBook5: Complex Data Model Part 2](https://youtu.be/XBhXxWb-E6Q)
