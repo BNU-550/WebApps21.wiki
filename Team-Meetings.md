@@ -11,5 +11,7 @@
 |  Team Name     |  Day    |  Hour   |
 |----------------|---------|---------|
 | EXPFarmers     |         |         |
-| EXPFarmers     |         |         |
-| EXPFarmers     |         |         |
+| Byte Me        |         |         |
+| Bad Coders     |         |         |
+| Coffee Lovers  |         |         |
+| Bad Coders     |         |         |
