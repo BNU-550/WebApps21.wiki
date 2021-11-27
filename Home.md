@@ -8,17 +8,18 @@ team project.
 [Thursday Lesson G5.01 13:00-16:00](https://teams.microsoft.com/l/meetup-join/19%3aizoqjxKiukTuAkBR1dA68w00AYEThpvD37yDPvrIS6Y1%40thread.tacv2/1632924982931?context=%7b%22Tid%22%3a%228fca115b-60cd-4375-a972-ef2b948c0fa5%22%2c%22Oid%22%3a%2285b2ffab-7112-48e6-92de-d2da18eedfeb%22%7d)
 ## Assessment CW1 Project Design
 
-1. [Teams Thursday 9:00 to 12:00](https://github.com/BNU-550/WebApps21/wiki/09-Student-Teams)
-2. [Teams Thursday 13:00 to 16:00](https://github.com/BNU-550/WebApps21/wiki/13-Student-Teams)
+1. [Teams List Thursday 9:00 to 12:00](https://github.com/BNU-550/WebApps21/wiki/09-Student-Teams)
+2. [Teams List Thursday 13:00 to 16:00](https://github.com/BNU-550/WebApps21/wiki/13-Student-Teams)
 3. [CW1 Marking Scheme](https://github.com/BNU-550/WebApps21/wiki/CW1-Marking)
+3. [CW2 Marking Scheme]()
 
 ## Assessment CW2a
 
 1. [LogBook 1](https://github.com/BNU-550/WebApps21/wiki/LogBook-1)
 2. [LogBook 2](https://github.com/BNU-550/WebApps21/wiki/LogBook-2)
-3. LogBook 3
+3. [LogBook 3]
 4. [LogBook 4](https://github.com/BNU-550/WebApps21/wiki/LogBook-4)
-5. LogBook 5
+5. [LogBook 5]
 
 
 
