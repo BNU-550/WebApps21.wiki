@@ -1,4 +1,4 @@
-# CO550 Web Applications 2021-2022 wiki!
+# CO550 WebApps Little Wiki!
 
 This wiki contains some additional resources for CO550, including the LogBooks
 for one of the assessments.  It also contains the list of teams for the
