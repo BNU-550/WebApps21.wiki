@@ -19,9 +19,9 @@
 Each team must hold one meeting in class or online each week.
 If a team member is absent for some weeks the following marks reduction may apply
 
-*	5 out of 6 - No adjustment
-*	4 out of 6 - 5% reduction.
-*	3 out of 6 - 10% reduction
-*	4 out of 6 - 20% reduction
-*	5 out of 6 - 50% reduction
-*	6 out of 6 - 100% reduction
+*	 2 out of 12 - No adjustment
+*	 4 out of 12 - 10% reduction.
+*	 6 out of 12 - 20% reduction
+*	 8 out of 12 - 30% reduction
+*	10 out of 12 - 50% reduction
+*	12 out of 12 - 100% reduction
