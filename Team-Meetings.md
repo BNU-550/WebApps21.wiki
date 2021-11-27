@@ -1,8 +1,8 @@
 |  Team Name     |  Day    |  Hour   |
 |----------------|---------|---------|
 | EXPFarmers     |         |         |
-| EXPFarmers     |         |         |
-| EXPFarmers     |         |         |
+| ClutchCoders   |         |         |
+| Mandem         |         |         |
 | EXPFarmers     |         |         |
 | EXPFarmers     |         |         |
 | EXPFarmers     |         |         |
