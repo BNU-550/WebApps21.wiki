@@ -4,8 +4,8 @@
 [13:00 to 13:30 Class Meeting Microsoft Teams URL](https://teams.microsoft.com/l/meetup-join/19%3aizoqjxKiukTuAkBR1dA68w00AYEThpvD37yDPvrIS6Y1%40thread.tacv2/1632924982931?context=%7b%22Tid%22%3a%228fca115b-60cd-4375-a972-ef2b948c0fa5%22%2c%22Oid%22%3a%2285b2ffab-7112-48e6-92de-d2da18eedfeb%22%7d)
 
 # 09:00 Group
-|  Team Name      |  Day    |  Hour   | Teams Meeting URL |
-|-----------------|---------|---------|:-------------------:|
+|  Team Name      |  Day    |  Hour   | Microsoft Teams Meeting URL |
+|-----------------|---------|---------|:---------------------------:|
 | E-Tuition       |   Thu   | 10:00   | [Teams Meeting URL](https://teams.microsoft.com/l/meetup-join/19%3aMozfeIDcEXwwKT20Xe4xdyXKuZptzghB6sUdo3JDjU01%40thread.tacv2/1632924438573?context=%7b%22Tid%22%3a%228fca115b-60cd-4375-a972-ef2b948c0fa5%22%2c%22Oid%22%3a%2285b2ffab-7112-48e6-92de-d2da18eedfeb%22%7d) |
 | ClutchCoders    |   Thu   | 10:30   |[Teams Meeting URL](https://teams.microsoft.com/l/meetup-join/19%3aMozfeIDcEXwwKT20Xe4xdyXKuZptzghB6sUdo3JDjU01%40thread.tacv2/1632924438573?context=%7b%22Tid%22%3a%228fca115b-60cd-4375-a972-ef2b948c0fa5%22%2c%22Oid%22%3a%2285b2ffab-7112-48e6-92de-d2da18eedfeb%22%7d) |
 | Mandem          |         |         |
@@ -13,10 +13,10 @@
 | Nicola Georgiev |         |         |
 
 # 13:00 Group
-|  Team Name     |  Day    |  Hour   |
-|----------------|---------|---------|
-| EXPFarmers     |         |         |
-| Byte Me        |         |         |
-| Bad Coders     |         |         |
-| Coffee Lovers  |         |         |
-| Block Busters  |         |         |
+|  Team Name     |  Day    |  Hour   | Microsoft Teams Meeting URL |
+|----------------|---------|---------|:---------------------------:|
+| EXPFarmers     |         |         | |
+| Byte Me        |         |         | |
+| Bad Coders     |         |         | |
+| Coffee Lovers  |         |         | |
+| Block Busters  |         |         | |
