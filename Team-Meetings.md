@@ -1,10 +1,15 @@
+# 09:00 Group
 |  Team Name     |  Day    |  Hour   |
 |----------------|---------|---------|
-| EXPFarmers     |         |         |
+| E-Tuition      |         |         |
 | ClutchCoders   |         |         |
 | Mandem         |         |         |
-| EXPFarmers     |         |         |
-| EXPFarmers     |         |         |
+| Louis Symons   |         |         |
+| Nicola     |         |         |
+
+# 13:00 Group
+|  Team Name     |  Day    |  Hour   |
+|----------------|---------|---------|
 | EXPFarmers     |         |         |
 | EXPFarmers     |         |         |
 | EXPFarmers     |         |         |
