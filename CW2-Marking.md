@@ -16,7 +16,7 @@
 
 
 ## Engagement Reduction
-Each team must hold one meeting in class or online each week.
+Each team must hold one meeting in class or online each week.       
 If a team member is absent for some weeks the following marks reduction may apply
 
 *	 2 out of 12 - No adjustment
