@@ -2,7 +2,7 @@
 |  Team Name     |  Day    |  Hour   |
 |----------------|---------|---------|
 | E-Tuition      |   Thu   | 10:00   |
-| ClutchCoders   |         |         |
+| ClutchCoders   |   Thu   | 10:30   |
 | Mandem         |         |         |
 | Louis Symons   |         |         |
 | Nicola     |         |         |
