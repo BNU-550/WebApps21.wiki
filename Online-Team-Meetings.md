@@ -15,7 +15,7 @@
 # 13:00 Group
 |  Team Name     |  Day    |  Hour   | Microsoft Teams Meeting URL |
 |----------------|---------|---------|:---------------------------:|
-| EXPFarmers     |         |         | |
+| EXPFarmers     |   Wed   |  15:00  | [Teams Meeting URL](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ODU2ZjM1NzEtZDJhNi00MTJiLTkzMTYtNWNjOTNmM2Y2NTI2%40thread.v2/0?context=%7b%22Tid%22%3a%228fca115b-60cd-4375-a972-ef2b948c0fa5%22%2c%22Oid%22%3a%2285b2ffab-7112-48e6-92de-d2da18eedfeb%22%7d)|
 | Byte Me        |         |         | |
 | Bad Coders     |         |         | |
 | Coffee Lovers  |         |         | |
