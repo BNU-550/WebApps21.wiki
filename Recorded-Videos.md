@@ -26,3 +26,6 @@ This page contains some useful face-to-face lesson or online session recordings
 ## Week 9
 * [LogBook5: Complex Data Model Part 1 Many-to-Many Relationships](https://youtu.be/JXUaZ0ZjzEM)
 * [LogBook5: Complex Data Model Part 2 Inheritance Relationships](https://youtu.be/XBhXxWb-E6Q)
+
+## Week 10
+* [9:00 Session - How to seed the Database](https://youtu.be/HHksDwUHhDw)
