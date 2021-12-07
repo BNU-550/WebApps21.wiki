@@ -3,17 +3,16 @@
 
 | Project Deliverable  | Marked By | Max Mark |
 | -------------------- |---------|:----:|
-| Updated Background & Changes   | Tutor | 5  |
-| Updated Feature List    | Tutor | 5  |
-| Updated Use Case Diagrams    | Tutor | 5 |
-| Updated ERD Diagrams         | Tutor | 5  |
-| Project Testing | Tutor |  10 |
-| Technical Report | Tutor | 10 |
-| Feature Demonstration Mark  | Tutor | 20  |
-| Feature Demonstration Mark | Students |  20  |
-| Feature Demonstration Mark | Team | 10  |
-| Team Evaluation  | Team | 10  |
-
+| Report: Updated Background & Changes   | Tutor | 5  |
+| Report: Updated Feature List    | Tutor | 5  |
+| Report: Updated Use Case Diagrams    | Tutor | 5 |
+| Report: Updated ERD Diagrams         | Tutor | 5  |
+| Report: Project Testing | Tutor |  10 |
+| Report: Technology Evaluation | Tutor | 10 |
+| Report: Application Evaluation  | Tutor | 10  |
+| Feature Demonstration  | Tutor | 20  |
+| Feature Demonstration  | Students |  20  |
+| Feature Demonstration  | Team  | 10  |
 
 ## Engagement Reduction
 Each team must hold one meeting in class or online each week.       
