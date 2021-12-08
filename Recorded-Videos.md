@@ -29,3 +29,5 @@ This page contains some useful face-to-face lesson or online session recordings
 
 ## Week 10
 * [9:00 Session - How to seed the Database](https://youtu.be/HHksDwUHhDw)
+## Week 11
+* [EXPF Team Separating Staff from Customers](https://youtu.be/Kw3yzA-f7ps)
