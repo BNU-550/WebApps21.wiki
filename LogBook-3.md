@@ -1,5 +1,5 @@
 # ASP.Net Web Applications
-## Q 1 (4 marks) Scaffolding
+## Question 1 (4 marks) Scaffolding
  
 Research and explain what ASP.NET Scaffolding is and why it is useful
 
@@ -15,7 +15,7 @@ their enrolled course details on the one page/view
 
 [INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
 
-## Task 3 (4 marks) Overposting
+## Question 3 (4 marks) Overposting
 
 Explain what over posting is and how to protect against it.
 
