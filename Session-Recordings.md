@@ -7,3 +7,12 @@ This page contains some useful face-to-face lesson or online session recordings
 [A face-to-face lesson on ERD Diagrams and Database Design](https://youtu.be/83jp3E97udA)
 
 [Week 5 What is in LogBooks 1 - 5 and the Project Design](https://youtu.be/bRMkyw3SQBg)
+
+# Week 12 Summary
+
+1. LogBook Feedback
+2. Russel Stone Meeting
+3. Project Implementation
+4. Project Demonstrations
+5. Project Marking
+6. Team Meetings over the vacation??
