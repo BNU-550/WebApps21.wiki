@@ -9,7 +9,7 @@ This page contains some useful face-to-face lesson or online session recordings
 [Week 5 What is in LogBooks 1 - 5 and the Project Design](https://youtu.be/bRMkyw3SQBg)
 
 # Week 12 Summary
-
+[CO550 Class Meeting at 9:00](https://youtu.be/FGuth7gozEg)
 1. LogBook Feedback
 2. Demonstrate [Web Forms Designer](https://www.youtube.com/watch?v=CVcK5n_rVVY&ab_channel=dotNET)
 2. Russel Stone Meeting - Jobs Survey
