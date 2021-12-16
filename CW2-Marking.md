@@ -1,4 +1,4 @@
-# CW2 Project Code Marking
+| Feature Demonstration  | Team  | 10  |# CW2 Project Code Marking
 ## Draft CW2 Mark Scheme (100%)
 
 | Project Deliverable  | Marked By | Max Mark |
@@ -10,9 +10,10 @@
 | Report: Project Testing | Tutor |  10 |
 | Report: Technology Evaluation | Tutor | 10 |
 | Report: Application Evaluation  | Tutor | 10  |
+| Report: Team Evaluation  | Team  | 10  |
 | Feature Demonstration  | Tutor | 20  |
 | Feature Demonstration  | Students |  20  |
-| Feature Demonstration  | Team  | 10  |
+
 
 ## Engagement Reduction
 Each team must hold one meeting in class or online each week.       
