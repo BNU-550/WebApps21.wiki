@@ -22,5 +22,34 @@ It also contains the list of teams for the team project.
 4. [LogBook 4](https://github.com/BNU-550/WebApps21/wiki/LogBook-4)
 5. [LogBook 5](https://github.com/BNU-550/WebApps21/wiki/LogBook-5)
 
+## Displaying Products to Customers
+~~~java
+<header class="jumbotron">
+    <h1>DigiGame Video Game Listing</h1>
+</header>
 
+<section>        
+    <div class="row">
+        @foreach (var item in Model.VideoGame) 
+        {
+            if (colNo > 0 && colNo % 3 == 0)
+            {
+                @:</div><div class="row">
+            }
+        
+            <div class="col-lg-4">
+                <div class="card" style="width: 18rem;">
+                    <img src="..." class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">@item.Title</h5>
+                        <p class="card-text">@item.Description</p>
+                        <a href="#" class="btn btn-primary">View Game</a>
+                    </div>
+                </div>
+            </div>
+            colNo++;
+        }
+    </div>
+</section>
+~~~
 
