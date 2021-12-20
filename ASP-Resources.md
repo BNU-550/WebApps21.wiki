@@ -1,4 +1,12 @@
 # Useful Resources for ASP.NET Core 5
+## Main Microsoft ASP.NET Tutorials
+[ASP.NET Core 5.0 Razor Movies](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/razor-pages/?view=aspnetcore-5.0)    
+[ASP.NET Core 5.0 MVC Movies](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/first-mvc-app/start-mvc?view=aspnetcore-5.0&tabs=visual-studio)    
+[ASP.NET Core 5.0 Razor Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/intro?view=aspnetcore-5.0&tabs=visual-studio)    
+[ASP.NET Core 5.0 MVC Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/?view=aspnetcore-5.0)    
+
+## Working with Images
+[Working with Images in an ASP.NET Web Pages (Razor) Site](https://docs.microsoft.com/en-us/aspnet/web-pages/overview/ui-layouts-and-themes/9-working-with-images)
 ## Bootstrap 5.1
 You will need to modify the layout page as in 5.1 it fails.    
 [How to update Bootstrap from 4.3 to 5.1](https://www.youtube.com/watch?v=di-m_SH-S-w&ab_channel=Keepcoding)
