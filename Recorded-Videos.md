@@ -31,3 +31,6 @@ This page contains some useful face-to-face lesson or online session recordings
 * [9:00 Session - How to seed the Database](https://youtu.be/HHksDwUHhDw)
 ## Week 11
 * [EXPF Team Separating Staff from Customers](https://youtu.be/nuw1ggjXzBc)
+
+## Week 12
+* [Razor - Displaying Products in a Public Page](https://youtu.be/14yE38QeQWc)     
