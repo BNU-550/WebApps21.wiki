@@ -1,14 +1,15 @@
 # Filtering Products by Multiple Categories
-Hi Jason
 
-I have got the platform filtering working without duplicating the VideoGame display page.
+This example is based of VideoGames each of which is available on multiple game platforms.  It is a many-to-many relationship between Game and Platform and the team wanted to display all the games on the XBox platform in one page, and all the Playstation games in
+the same page by using a filter.
 
-Firstly I have added a new asp-route- helper tag to the menu links, e.g. 
+Firstly I added a new asp-route- helper tag to the menu links, e.g. 
 
+![Menu Link](https://github.com/BNU-550/WebApps21/blob/main/images/asp-route-filter.png)
  
 Asp-route-filter is a made up name.  A parameter has been added to the Index page’s onGet called filter
 
- 
+![OnGet Method](https://github.com/BNU-550/WebApps21/blob/main/images/OnGet.png)
 
 That parameter is passed into the Index.cshtml page via ViewData[“Platform”]
 The query has been modified to include the list of Platforms for each VideoGame
