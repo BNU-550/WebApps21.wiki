@@ -27,7 +27,50 @@ It works, but I do not like having so much C# code in the cshtml Razor page.
 It would have been better if it could be done by a LINQ query in the
 cshtml.cs page
 
-![C# Code ](https://github.com/BNU-550/WebApps21/blob/main/images/Filter%20Code.png)
+~~~
+        @foreach (var item in Model.VideoGames) 
+        {
+            bool isAvailable = false;
+            
+            if(String.IsNullOrEmpty(filter))
+            {
+                isAvailable = true;
+            }
+            
+            if(item.Platforms != null && !isAvailable)
+            {
+                foreach(Platform platform in item.Platforms)
+                {
+                    if(platform.PlatformID.StartsWith(filter))
+                    {
+                        isAvailable = true;
+                    }
+                }
+            }
+
+            if(isAvailable)
+            {
+                if (colNo > 0 && colNo % 3 == 0)
+                {
+                    @:</div><div class="row">
+                }
+        
+                <div class="col-lg-4">
+                    <div class="card" style="width: 18rem;">
+                      <img src="/images/@item.CoverImage" class="card-img-top" 
+                        height=350 width=200 alt="Game cover">
+                      <div class="card-body">
+                        <h5 class="card-title">@item.Title</h5>
+                        <p class="card-text">@item.Description</p>
+                        <a href="#" class="btn btn-primary">View Game</a>
+                      </div>
+                    </div>
+                </div>
+
+                colNo++;                
+            }
+        }
+~~~
 I could not work out how to do such in a LINQ query
 
 
