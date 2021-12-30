@@ -5,7 +5,13 @@ the same page by using a filter.
 
 Firstly I added a new asp-route- helper tag to the menu links, e.g. 
 
-![Menu Link](https://github.com/BNU-550/WebApps21/blob/main/images/asp-route-filter.png)
+~~~c#
+    <li class="nav-item">
+        <a class="nav-link text-dark" asp-area="" 
+            asp-page="/Index" asp-route-filter="PlayStation">PlayStation 
+        </a>
+    </li>
+~~~
  
 Asp-route-filter is a made up name.  A parameter has been added to the Index page’s onGet called filter
 
