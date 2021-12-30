@@ -32,7 +32,22 @@ Asp-route-filter is a made up name.  A parameter has been added to the Index pag
 That parameter is passed into the Index.cshtml page via ViewData[“Platform”]
 The query has been modified to include the list of Platforms for each VideoGame
  
-![ViewData](https://github.com/BNU-550/WebApps21/blob/main/images/ViewData.png)
+~~~c#
+@page
+@using ASP_Razor_TeamEXPFarmers.Models
+@model ASP_Razor_TeamEXPFarmers.Pages.IndexModel
+
+@{
+    ViewData["Title"] = "DigiGame Video Game Listing";
+    int colNo = 0;
+
+    string filter = (string)ViewData["Platform"];
+}
+<header class="jumbotron">
+    <h1>DigiGame Video Game Listing</h1>
+</header>
+
+~~~
 
 I had to enter the VideoGame Platforms into the database table manually as it was not included in the
 Seeding (which it could have been)
