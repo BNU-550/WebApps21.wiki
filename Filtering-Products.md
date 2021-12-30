@@ -15,8 +15,20 @@ Firstly I added a new asp-route- helper tag to the menu links, e.g.
  
 Asp-route-filter is a made up name.  A parameter has been added to the Index page’s onGet called filter
 
-![OnGet Method](https://github.com/BNU-550/WebApps21/blob/main/images/OnGet.png)
+~~~c#
+        public async Task OnGetAsync(string filter)
+        {
+             if(!String.IsNullOrEmpty(filter))
+            {
+                ViewData["Platform"] = filter;
+            }
 
+            VideoGames = await _context.VideoGames
+                .Include(g => g.Platforms)
+                .ToListAsync();
+        }
+
+~~~
 That parameter is passed into the Index.cshtml page via ViewData[“Platform”]
 The query has been modified to include the list of Platforms for each VideoGame
  
