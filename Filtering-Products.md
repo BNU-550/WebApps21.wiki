@@ -27,7 +27,7 @@ It works, but I do not like having so much C# code in the cshtml Razor page.
 It would have been better if it could be done by a LINQ query in the
 cshtml.cs page
 
-~~~
+~~~c#
         @foreach (var item in Model.VideoGames) 
         {
             bool isAvailable = false;
