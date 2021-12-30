@@ -27,6 +27,7 @@ It works, but I do not like having so much C# code in the cshtml Razor page.
 It would have been better if it could be done by a LINQ query in the
 cshtml.cs page
 
+![C# Code ](https://github.com/BNU-550/WebApps21/blob/main/images/Filter%20Code.png)
 I could not work out how to do such in a LINQ query
 
 
