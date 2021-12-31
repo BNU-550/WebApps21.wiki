@@ -2,6 +2,7 @@
 
 This example is based of VideoGames each of which is available on multiple game platforms.  It is a many-to-many relationship between Game and Platform and the team wanted to display all the games on the XBox platform in one page, and all the Playstation games in
 the same page by using a filter.
+
 ![ERD](https://github.com/BNU-550/WebApps21/blob/main/images/Games%20ERD.png)
 
 To make things more difficult there was no linking table in the database context class containing VideoGameID and PlatformID as Microsoft generated that database table automatically.
