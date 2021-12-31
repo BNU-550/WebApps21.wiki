@@ -9,7 +9,7 @@ To make things more difficult there was no linking table in the database context
 
 This team wanted to display VideoGames in different pages, one for each of the platforms.  In order to avoid having 6 almost identical pages, we wanted to have the one page displaying vidoe games, and use a filter to select which games to display.
 
-I started by added a new asp-route- helper tag to the main menu links, e.g. 
+I started by added a new **asp-route-** helper tag to the main menu links, e.g. 
 ~~~c#
     <li class="nav-item">
         <a class="nav-link text-dark" asp-area="" 
