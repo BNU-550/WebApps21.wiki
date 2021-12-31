@@ -18,7 +18,7 @@ I started by added a new **asp-route-** helper tag to the main menu links, e.g.
     </li>
 ~~~
  
-**asp-route-filter** is a made up name.  A parameter has been added to the Index page’s onGet called filter
+**asp-route-filter** is a made up name.  A parameter has been added to the Index page’s onGet called **filter**
 
 ~~~c#
         public async Task OnGetAsync(string filter)
