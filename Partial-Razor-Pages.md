@@ -99,4 +99,5 @@ In this case the partial view displayed a person
 </section>
 ~~~
 Which renders as:-
+
 ![Person View](https://github.com/BNU-550/WebApps21/blob/main/images/Person%20Partial.png)
