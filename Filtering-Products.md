@@ -2,9 +2,13 @@
 
 This example is based of VideoGames each of which is available on multiple game platforms.  It is a many-to-many relationship between Game and Platform and the team wanted to display all the games on the XBox platform in one page, and all the Playstation games in
 the same page by using a filter.
+![ERD](https://github.com/BNU-550/WebApps21/blob/main/images/Games%20ERD.png)
 
-Firstly I added a new asp-route- helper tag to the menu links, e.g. 
+To make things more difficult there was no linking table in the database context class containing VideoGameID and PlatformID as Microsoft generated that database table automatically.
 
+This team wanted to display VideoGames in different pages, one for each of the platforms.  In order to avoid having 6 almost identical pages, we wanted to have the one page displaying vidoe games, and use a filter to select which games to display.
+
+I started by added a new asp-route- helper tag to the main menu links, e.g. 
 ~~~c#
     <li class="nav-item">
         <a class="nav-link text-dark" asp-area="" 
