@@ -25,9 +25,9 @@ change to:-
             @Html.DisplayNameFor(model => model.FirstName)
         </dt>
 ~~~
-To use this partial View modify the CRUD page so it calls the partial View
+To use this partial View modify the CRUD page so it calls the partial View using a <partial> tag helper and passing in the required model.
 ~~~java
-@model ASP_Razor_TeamEXPFarmers.Pages.Customers.DetailsModel
+@model ASP_Razor_ProjectName.Pages.Customers.DetailsModel
 
 @{
     ViewData["Title"] = "Details";
@@ -40,4 +40,63 @@ To use this partial View modify the CRUD page so it calls the partial View
         class="btn btn-primary">Edit</a>
     <a asp-page="./Index" class="btn btn-success">Back to List</a>
 </div>
+~~~
+
+In this case the partial view displayed a person
+~~~c#
+@using ASP_Razor_ProjectName.Models
+@model Person
+
+<header class="jumbotron">
+    <h1>
+        @if(Model.IsCustomer)
+        {
+            <span>Customer: </span>
+        }
+        else if(Model.IsStaff)
+        {
+            <span>Staff: </span>
+        }
+        @Model.FullName
+    </h1>
+</header>
+
+<section>
+    <h4>Personal Details</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.FirstName)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.FirstName)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.LastName)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.LastName)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Email)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Email)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.ContactNumber)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.ContactNumber)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.DateOfBirth)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.DateOfBirth)
+        </dd>
+    </dl>
+</section>
+
+
 ~~~
