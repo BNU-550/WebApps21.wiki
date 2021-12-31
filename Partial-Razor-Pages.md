@@ -1,4 +1,5 @@
 # Partial Razor Pages
+[This Page helped me - Learn Razor Pages](https://www.learnrazorpages.com/razor-pages/partial-pages)     
 Many of the CRUD Pages can be used for the public pages as well.  Using Partial pages is a way of avoiding code duplication. The partial page can be used in a CRUD page and a public page.  The example that follows is how to user a Person Details page both for CRUD pages and for a My Account public page.
 
 ## Add an empty Razor View
