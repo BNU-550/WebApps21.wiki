@@ -1,10 +1,11 @@
 # Partial Razor Pages
 Many of the CRUD Pages can be used for the public pages as well.  Using Partial pages is a way of avoiding code duplication. The partial page can be used in a CRUD page and a public page.  The example that follows is how to user a Person Details page both for CRUD pages and for a My Account public page.
 
-## Add a Razor Page View
-This Razor page has no code behind file.  Cut out the main display element and paste it in this page.
+## Add an empty Razor View
+This Razor view has no code behind file and no @page.  
 
-Add a @model DataType which specify what type of model the page needs
+Cut out the main display element of the CRUD page and paste it in this view.
+Add a @model DataType which specifies what type of model the page uses in this case Person
 
 ~~~java
 @using ASP_Razor_ProjectName.Models
