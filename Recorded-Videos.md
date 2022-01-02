@@ -36,4 +36,5 @@ This page contains some useful face-to-face lesson or online session recordings
 * [Razor - Displaying Products in a Public Page](https://youtu.be/14yE38QeQWc)     
 
 ## Xmas Vacation
-* [Razor - Adding a Customer Accounts Page](https://youtu.be/xkayZX_2e2g)
+* [Razor - Adding a Customer My Accounts Page](https://youtu.be/xkayZX_2e2g)      
+* [Razor - Completing a Customer My Accounts page](https://youtu.be/9ufhWqZ51pM)
