@@ -7,6 +7,10 @@
 
 ## Working with Images
 [Working with Images in an ASP.NET Web Pages (Razor) Site](https://docs.microsoft.com/en-us/aspnet/web-pages/overview/ui-layouts-and-themes/9-working-with-images)
+
+## Authorisation with Roles
+You need to modify startup.cs
+![Startup.cs](https://github.com/BNU-550/WebApps21/blob/main/images/AddStaffPolicy.png)
 ## Bootstrap 5.1
 You will need to modify the layout page as in 5.1 it fails.    
 [How to update Bootstrap from 4.3 to 5.1](https://www.youtube.com/watch?v=di-m_SH-S-w&ab_channel=Keepcoding)
