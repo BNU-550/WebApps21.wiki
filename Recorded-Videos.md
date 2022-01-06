@@ -40,5 +40,5 @@ This page contains some useful face-to-face lesson or online session recordings
 * [Razor - Completing a Customer My Accounts page](https://youtu.be/9ufhWqZ51pM)
 
 ## 2022 January
-* [Webserver - Adding a shared database](https://youtu.be/JvY7fxf0Gsg)     
-* [Webserver - Deploying an ASP.NET Core Website]()
+* [Database Server - Adding a shared database](https://youtu.be/JvY7fxf0Gsg)     
+* [Web Server - Deploying an ASP.NET Core Website]()
