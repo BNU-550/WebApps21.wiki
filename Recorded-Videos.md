@@ -38,3 +38,7 @@ This page contains some useful face-to-face lesson or online session recordings
 ## Xmas Vacation
 * [Razor - Adding a Customer My Accounts Page](https://youtu.be/xkayZX_2e2g)      
 * [Razor - Completing a Customer My Accounts page](https://youtu.be/9ufhWqZ51pM)
+
+## 2022 January
+* [Webserver - Adding a shared database](https://youtu.be/JvY7fxf0Gsg)     
+* [Webserver - Deploying an ASP.NET Core Website]()
