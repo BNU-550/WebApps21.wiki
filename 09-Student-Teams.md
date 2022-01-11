@@ -16,7 +16,7 @@
 | Matt Driver | 3 | Lead Programmer | 
 
 
-## **Team Name:** Mandem
+## **Team Name:** [Mandem]( https://github.com/BNU-550/WebStore)
 
 | Name | Attendance  | Job Role | 
 |------|:------------:|----------|
