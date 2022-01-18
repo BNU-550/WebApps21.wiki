@@ -18,6 +18,7 @@ Then add the role such as Staff or Admin
 ![ASP Roles](https://github.com/BNU-550/WebApps21/blob/main/images/ASPNetRoles.png)   
 
 Then add the linking table AspNetUerRoles linking the id of a user to the role id    
+
 ![ASP UserRoles](https://github.com/BNU-550/WebApps21/blob/main/images/AspNetUserRoles.png)
 
 You need to modify startup.cs
