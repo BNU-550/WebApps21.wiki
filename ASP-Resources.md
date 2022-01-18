@@ -21,7 +21,7 @@ Then add the linking table AspNetUerRoles linking the id of a user to the role i
 
 ![ASP UserRoles](https://github.com/BNU-550/WebApps21/blob/main/images/AspNetUserRoles.png)
 
-You need to modify startup.cs by AddRole() and AddPolicy() as shown below
+You need to modify startup.cs by AddRoleManager() and AddPolicy() as shown below
 
 ![Startup.cs](https://github.com/BNU-550/WebApps21/blob/main/images/AddStaffPolicy.png)
 ## Bootstrap 5.1
