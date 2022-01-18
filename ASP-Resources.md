@@ -9,6 +9,12 @@
 [Working with Images in an ASP.NET Web Pages (Razor) Site](https://docs.microsoft.com/en-us/aspnet/web-pages/overview/ui-layouts-and-themes/9-working-with-images)
 
 ## Authorisation with Roles
+You need to register at least two kinds of user, a customer that cannot access CRUD pages, and a member of staff who can
+     
+![ASP Users](https://github.com/BNU-550/WebApps21/blob/main/images/ASPNetUsers.png)
+
+The add the role
+|[ASP User Roles]()
 You need to modify startup.cs
 ![Startup.cs](https://github.com/BNU-550/WebApps21/blob/main/images/AddStaffPolicy.png)
 ## Bootstrap 5.1
