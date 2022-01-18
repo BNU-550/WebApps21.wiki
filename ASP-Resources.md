@@ -13,13 +13,15 @@ You need to register at least two kinds of user, a customer that cannot access C
      
 ![ASP Users](https://github.com/BNU-550/WebApps21/blob/main/images/ASPNetUsers.png)
 
-Then add the role such as Staff or Admin       
+Then add the role such as Staff or Admin      
+ 
 ![ASP Roles](https://github.com/BNU-550/WebApps21/blob/main/images/ASPNetRoles.png)   
 
 Then add the linking table AspNetUerRoles linking the id of a user to the role id    
 ![ASP UserRoles](https://github.com/BNU-550/WebApps21/blob/main/images/AspNetUserRoles.png)
 
 You need to modify startup.cs
+
 ![Startup.cs](https://github.com/BNU-550/WebApps21/blob/main/images/AddStaffPolicy.png)
 ## Bootstrap 5.1
 You will need to modify the layout page as in 5.1 it fails.    
