@@ -24,6 +24,12 @@ Then add the linking table AspNetUerRoles linking the id of a user to the role i
 You need to modify startup.cs by AddRoleManager() and AddPolicy() as shown below
 
 ![Startup.cs](https://github.com/BNU-550/WebApps21/blob/main/images/AddStaffPolicy.png)
+
+If you are using Razor Pages then you must add **[Authorize(Roles="Staff")]** to the C# class
+
+If you are using MVC then add the same annotation to either the controller class or any controller
+method
+
 ## Bootstrap 5.1
 You will need to modify the layout page as in 5.1 it fails.    
 [How to update Bootstrap from 4.3 to 5.1](https://www.youtube.com/watch?v=di-m_SH-S-w&ab_channel=Keepcoding)
