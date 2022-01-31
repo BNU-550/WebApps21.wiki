@@ -1,5 +1,8 @@
-| Feature Demonstration  | Team  | 10  |# CW2 Project Code Marking
-## Draft CW2 Mark Scheme (100%)
+# CW2 Mark Scheme (100%)
+This report should be based on the guidelines for technical reports such as listed below.
+Your third year project report is typical of academic formal reports.
+
+[IEEE Guide to Technical Report Writing](https://ias.ieee.org/images/files/CMD/2020/2020-01-16_IET_Technical_Report_Writing_Guidelines.pdf)
 
 | Project Deliverable  | Marked By | Max Mark |
 | -------------------- |---------|:----:|
