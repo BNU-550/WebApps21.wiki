@@ -17,6 +17,13 @@ Your third year project report is typical of academic formal reports.
 | Feature Demonstration  | Tutor | 20  |
 | Feature Demonstration  | Students |  20  |
 
+## Marks Distribution
+
+![CO550 Marks](https://github.com/BNU-550/WebApps21/blob/main/images/CO550%20Marks.png)
+
+Only 5 students are in danger of failing and they did not hand in any work
+for 1 or more of the assessments.  All students who completed all of the assessments
+have passed.
 
 ## Engagement Reduction
 Each team must hold one meeting in class or online each week.       
