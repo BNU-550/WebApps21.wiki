@@ -34,6 +34,12 @@ If you are using Razor Pages then you must add **[Authorize(Roles="Staff")]** to
 If you are using MVC then add the same annotation to either the controller class or any controller
 method
 
+## Blazor
+I have found 3 sets of YouTube tutorials on how to use Blazor
+
+[Beginners Guide to Blazor]()    
+[Blazing-Pizza Tutorials](https://www.youtube.com/watch?v=gUfpfCluY34&ab_channel=VenkatMarisetty)    
+
 ## Bootstrap 5.1
 You will need to modify the layout page as in 5.1 it fails.    
 [How to update Bootstrap from 4.3 to 5.1](https://www.youtube.com/watch?v=di-m_SH-S-w&ab_channel=Keepcoding)
