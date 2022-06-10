@@ -7,3 +7,8 @@ I have found 3 sets of YouTube tutorials on how to use Blazor
 
 [Beginners Guide to Blazor]()    
 [Blazing-Pizza Tutorials](https://www.youtube.com/watch?v=gUfpfCluY34&ab_channel=VenkatMarisetty)  
+
+The following videos compare the main ways of developing mobile apps
+
+[Choosing the best mobile app framework](https://www.youtube.com/watch?v=4m7msadL5iA&t=628s&ab_channel=MicrosoftforStartups)
+[]()
