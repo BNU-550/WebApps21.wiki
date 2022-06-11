@@ -9,6 +9,7 @@
 [PHP versus ASP.NET (2020)](https://www.excellentwebworld.com/php-vs-asp-net/)     
 [Why ASP.NET Core is the best choice to build enterprise web applications](https://hub.packtpub.com/why-asp-net-core-is-the-best-choice-to-build-enterprise-web-applications-interview/)    
 [PHP Frameworks versus ASP.NET Core](https://www.linkedin.com/pulse/php-frameworks-vs-aspnet-core-fakhar-anwar)    
+[PHP versus ASP.NET: How to choose the right one](https://www.pixelcrayons.com/blog/php-vs-asp-net-how-to-choose-the-right-one/)
 
 
 ## Working with Images
