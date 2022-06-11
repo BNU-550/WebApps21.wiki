@@ -45,7 +45,10 @@ method
 I have found 3 sets of YouTube tutorials on how to use Blazor
 
 [Beginners Guide to Blazor](https://www.youtube.com/watch?v=9BhbGbTsyeE&t=4s&ab_channel=dotNET)    
-[Blazing-Pizza Tutorials](https://www.youtube.com/watch?v=gUfpfCluY34&ab_channel=VenkatMarisetty)  
+[Blazing-Pizza Tutorials](https://www.youtube.com/watch?v=gUfpfCluY34&ab_channel=VenkatMarisetty) 
+
+[Building Flappy Bird with Blazor: Tutorial 1](https://www.youtube.com/watch?v=wTmZCu16LNU&ab_channel=ErinMcLaughlin)    
+[Building Flappy Bird with Blazor: Tutorial 2](https://www.youtube.com/watch?v=QHBFd6TCFR4&ab_channel=ErinMcLaughlin)    
 
 The following videos compare the main ways of developing mobile apps
 
