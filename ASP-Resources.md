@@ -1,4 +1,4 @@
-# Useful Resources for ASP.NET Core 5
+# Useful Resources for ASP.NET Core 6
 ## Main Microsoft ASP.NET Tutorials
 [ASP.NET Core 5.0 Razor Movies](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/razor-pages/?view=aspnetcore-5.0)    
 [ASP.NET Core 5.0 MVC Movies](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/first-mvc-app/start-mvc?view=aspnetcore-5.0&tabs=visual-studio)    
@@ -34,11 +34,21 @@ If you are using Razor Pages then you must add **[Authorize(Roles="Staff")]** to
 If you are using MVC then add the same annotation to either the controller class or any controller
 method
 
-## Blazor
+## Guide to using Blazor
+### Microsoft Tutorials for Blazor
+[Blazor with Data](https://docs.microsoft.com/en-gb/learn/modules/interact-with-data-blazor-web-apps/5-exercise-access-data-from-blazor-components)
+
+### YouTube Videos for Blazor
 I have found 3 sets of YouTube tutorials on how to use Blazor
 
-[Beginners Guide to Blazor]()    
-[Blazing-Pizza Tutorials](https://www.youtube.com/watch?v=gUfpfCluY34&ab_channel=VenkatMarisetty)    
+[Beginners Guide to Blazor](https://www.youtube.com/watch?v=9BhbGbTsyeE&t=4s&ab_channel=dotNET)    
+[Blazing-Pizza Tutorials](https://www.youtube.com/watch?v=gUfpfCluY34&ab_channel=VenkatMarisetty)  
+
+The following videos compare the main ways of developing mobile apps
+
+[Choosing the best mobile app framework](https://www.youtube.com/watch?v=4m7msadL5iA&t=628s&ab_channel=MicrosoftforStartups)     
+[Best mobile development language 2022](https://www.youtube.com/watch?v=QSRS0YrsEN0&ab_channel=AndrewHoffman)     
+[WebAssembly / Blazor Are The Future Of Web Development...DONT MISS OUT!](https://www.youtube.com/watch?v=7MmREBoO07o&ab_channel=CoderFoundry)      
 
 ## Bootstrap 5.1
 You will need to modify the layout page as in 5.1 it fails.    
