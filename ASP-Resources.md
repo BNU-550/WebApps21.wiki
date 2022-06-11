@@ -1,9 +1,9 @@
 # Useful Resources for ASP.NET Core 6
 ## Main Microsoft ASP.NET Tutorials
-[ASP.NET Core 5.0 Razor Movies](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/razor-pages/?view=aspnetcore-5.0)    
-[ASP.NET Core 5.0 MVC Movies](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/first-mvc-app/start-mvc?view=aspnetcore-5.0&tabs=visual-studio)    
-[ASP.NET Core 5.0 Razor Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/intro?view=aspnetcore-5.0&tabs=visual-studio)    
-[ASP.NET Core 5.0 MVC Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/?view=aspnetcore-5.0)    
+[ASP.NET Core 6.0 Razor Movies](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/razor-pages/?view=aspnetcore-6.0)    
+[ASP.NET Core 6.0 MVC Movies](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/first-mvc-app/start-mvc?view=aspnetcore-6.0&tabs=visual-studio)    
+[ASP.NET Core 6.0 Razor Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/intro?view=aspnetcore-6.0&tabs=visual-studio)    
+[ASP.NET Core 6.0 MVC Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/?view=aspnetcore-6.0)    
 
 ## ASP.NET versus PHP
 [PHP versus ASP.NET (2020)](https://www.excellentwebworld.com/php-vs-asp-net/)     
