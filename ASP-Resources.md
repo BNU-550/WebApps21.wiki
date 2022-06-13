@@ -11,6 +11,27 @@
 [PHP Frameworks versus ASP.NET Core](https://www.linkedin.com/pulse/php-frameworks-vs-aspnet-core-fakhar-anwar)    
 [PHP versus ASP.NET: How to choose the right one](https://www.pixelcrayons.com/blog/php-vs-asp-net-how-to-choose-the-right-one/)
 
+## Guide to using Blazor
+### Microsoft Tutorials for Blazor
+[Blazor with Data](https://docs.microsoft.com/en-gb/learn/modules/interact-with-data-blazor-web-apps/5-exercise-access-data-from-blazor-components)
+
+### YouTube Videos for Blazor
+I have found 3 sets of YouTube tutorials on how to use Blazor
+
+[Beginners Guide to Blazor](https://www.youtube.com/watch?v=9BhbGbTsyeE&t=4s&ab_channel=dotNET)    
+[Blazing-Pizza Tutorials](https://www.youtube.com/watch?v=gUfpfCluY34&ab_channel=VenkatMarisetty) 
+
+[Building Flappy Bird with Blazor: Tutorial 1](https://www.youtube.com/watch?v=wTmZCu16LNU&ab_channel=ErinMcLaughlin)    
+[Building Flappy Bird with Blazor: Tutorial 2](https://www.youtube.com/watch?v=QHBFd6TCFR4&ab_channel=ErinMcLaughlin)    
+[Building Flappy Bird with Blazor: Tutorial ](https://www.youtube.com/watch?v=DfJ5HVrWhnM&ab_channel=ErinMcLaughlin)
+
+[Modern Web Dev with Blazor and .NET Core 6.0](https://www.youtube.com/watch?v=lRYrhj9lwQk&ab_channel=SSWTV%7CVideosfordevelopers%2Cbydevelopers)
+
+The following videos compare the main ways of developing mobile apps
+
+[Choosing the best mobile app framework](https://www.youtube.com/watch?v=4m7msadL5iA&t=628s&ab_channel=MicrosoftforStartups)     
+[Best mobile development language 2022](https://www.youtube.com/watch?v=QSRS0YrsEN0&ab_channel=AndrewHoffman)     
+[WebAssembly / Blazor Are The Future Of Web Development...DONT MISS OUT!](https://www.youtube.com/watch?v=7MmREBoO07o&ab_channel=CoderFoundry)      
 
 ## Working with Images
 [Working with Images in an ASP.NET Web Pages (Razor) Site](https://docs.microsoft.com/en-us/aspnet/web-pages/overview/ui-layouts-and-themes/9-working-with-images)
@@ -36,28 +57,6 @@ If you are using Razor Pages then you must add **[Authorize(Roles="Staff")]** to
 
 If you are using MVC then add the same annotation to either the controller class or any controller
 method
-
-## Guide to using Blazor
-### Microsoft Tutorials for Blazor
-[Blazor with Data](https://docs.microsoft.com/en-gb/learn/modules/interact-with-data-blazor-web-apps/5-exercise-access-data-from-blazor-components)
-
-### YouTube Videos for Blazor
-I have found 3 sets of YouTube tutorials on how to use Blazor
-
-[Beginners Guide to Blazor](https://www.youtube.com/watch?v=9BhbGbTsyeE&t=4s&ab_channel=dotNET)    
-[Blazing-Pizza Tutorials](https://www.youtube.com/watch?v=gUfpfCluY34&ab_channel=VenkatMarisetty) 
-
-[Building Flappy Bird with Blazor: Tutorial 1](https://www.youtube.com/watch?v=wTmZCu16LNU&ab_channel=ErinMcLaughlin)    
-[Building Flappy Bird with Blazor: Tutorial 2](https://www.youtube.com/watch?v=QHBFd6TCFR4&ab_channel=ErinMcLaughlin)    
-[Building Flappy Bird with Blazor: Tutorial ](https://www.youtube.com/watch?v=DfJ5HVrWhnM&ab_channel=ErinMcLaughlin)
-
-[Modern Web Dev with Blazor and .NET Core 6.0](https://www.youtube.com/watch?v=lRYrhj9lwQk&ab_channel=SSWTV%7CVideosfordevelopers%2Cbydevelopers)
-
-The following videos compare the main ways of developing mobile apps
-
-[Choosing the best mobile app framework](https://www.youtube.com/watch?v=4m7msadL5iA&t=628s&ab_channel=MicrosoftforStartups)     
-[Best mobile development language 2022](https://www.youtube.com/watch?v=QSRS0YrsEN0&ab_channel=AndrewHoffman)     
-[WebAssembly / Blazor Are The Future Of Web Development...DONT MISS OUT!](https://www.youtube.com/watch?v=7MmREBoO07o&ab_channel=CoderFoundry)      
 
 ## Bootstrap 5.1
 You will need to modify the layout page as in 5.1 it fails.    
