@@ -51,6 +51,8 @@ I have found 3 sets of YouTube tutorials on how to use Blazor
 [Building Flappy Bird with Blazor: Tutorial 2](https://www.youtube.com/watch?v=QHBFd6TCFR4&ab_channel=ErinMcLaughlin)    
 [Building Flappy Bird with Blazor: Tutorial ](https://www.youtube.com/watch?v=DfJ5HVrWhnM&ab_channel=ErinMcLaughlin)
 
+[Modern Web Dev with Blazor and .NET Core 6.0](https://www.youtube.com/watch?v=lRYrhj9lwQk&ab_channel=SSWTV%7CVideosfordevelopers%2Cbydevelopers)
+
 The following videos compare the main ways of developing mobile apps
 
 [Choosing the best mobile app framework](https://www.youtube.com/watch?v=4m7msadL5iA&t=628s&ab_channel=MicrosoftforStartups)     
