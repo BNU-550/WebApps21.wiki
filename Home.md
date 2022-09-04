@@ -15,7 +15,7 @@ It also contains the list of teams for the team project.
 3. [CW1 Marking Scheme](https://github.com/BNU-550/WebApps21/wiki/CW1-Marking)
 3. [CW2 Marking Scheme](https://github.com/BNU-550/WebApps21/wiki/CW2-Marking)
 
-## Assessment CW2a
+## Assessment CW2a ASP.NET Core 6.0 LogBooks
 
 1. [LogBook 1](https://github.com/BNU-550/WebApps21/wiki/LogBook-1)
 2. [LogBook 2](https://github.com/BNU-550/WebApps21/wiki/LogBook-2)
