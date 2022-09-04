@@ -9,4 +9,5 @@
 [Assessment CW2](https://github.com/BNU-550/WebApps21/wiki/CW2-Marking)    
 
 # Resources
-[ASP.NET Core 6](https://github.com/BNU-550/WebApps21/wiki/ASP-Resources)
+[ASP.NET Core 6](https://github.com/BNU-550/WebApps21/wiki/ASP-Resources)     
+[Filtering Products](https://github.com/BNU-550/WebApps21/wiki/Filtering-Products)
