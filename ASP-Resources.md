@@ -13,12 +13,12 @@
 
 ## Guide to using Blazor
 ### Microsoft Tutorials for Blazor
-[Blazor with Data](https://docs.microsoft.com/en-gb/learn/modules/interact-with-data-blazor-web-apps/5-exercise-access-data-from-blazor-components)
+[Blazor with Data](https://docs.microsoft.com/en-gb/learn/modules/interact-with-data-blazor-web-apps/5-exercise-access-data-from-blazor-components)      
+[Microsoft Blazor Documentation](https://docs.microsoft.com/en-us/dotnet/architecture/blazor-for-web-forms-developers/)    
 
-### Blazor Websites
+### Other Blazor Websites
 [Blazor University](https://blazor-university.com/)     
 [Learn Blazor](https://learn-blazor.com/index.htm)     
-[Microsoft Blazor Documentation](https://docs.microsoft.com/en-us/dotnet/architecture/blazor-for-web-forms-developers/)    
 
 ### YouTube Videos for Blazor
 I have found 3 sets of YouTube tutorials on how to use Blazor
