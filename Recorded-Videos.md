@@ -1,6 +1,6 @@
 # CO550 Recorded Videos
-
 This page contains some useful face-to-face lesson or online session recordings
+
 ## Week 2
 * [ERD Diagrams and Database Design](https://youtu.be/83jp3E97udA)     
 * [ASP-Razor-CurrencyConverter](https://youtu.be/T_bAsrZKwRU)    
@@ -14,7 +14,8 @@ This page contains some useful face-to-face lesson or online session recordings
 
 ## Week 5
 * [ASP-Razor-Contoso Demonstration Stage 1](https://youtu.be/wpMTF5e3MSM)     
-* [ASP-MVC-Contoso Demonstration Stage 1](https://youtu.be/vPUGZELyy9c)
+* [ASP-MVC-Contoso Demonstration Stage 1](https://youtu.be/vPUGZELyy9c)    
+* [Week 5 What is in LogBooks 1 - 5 and the Project Design](https://youtu.be/bRMkyw3SQBg)
 
 ## Week 6
 * [Contoso Stage 2: Using related data in a Details page (razor and mvc)](https://youtu.be/vdXzMydqIz0)
