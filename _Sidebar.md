@@ -14,6 +14,7 @@
 [LogBook 5](https://github.com/BNU-550/WebApps21/wiki/LogBook-5)    
 
 # Resources
+[Recorded Videos](https://github.com/BNU-550/WebApps21/wiki/Recorded-Videos)    
 [ASP.NET Core 6](https://github.com/BNU-550/WebApps21/wiki/ASP-Resources)     
 [Filtering Products](https://github.com/BNU-550/WebApps21/wiki/Filtering-Products)     
 [Partial Pages](https://github.com/BNU-550/WebApps21/wiki/Partial-Razor-Pages-Views)    
