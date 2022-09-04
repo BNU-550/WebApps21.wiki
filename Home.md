@@ -10,8 +10,8 @@ It also contains the list of teams for the team project.
 
 ## Assessment CW1 Project Design & CW2b Project Implementation
 
-1. [Teams List Thursday 9:00 to 12:00](https://github.com/BNU-550/WebApps21/wiki/09-Student-Teams)
-2. [Teams List Thursday 13:00 to 16:00](https://github.com/BNU-550/WebApps21/wiki/13-Student-Teams)
+1. [Teams List Day 9:00 to 12:00](https://github.com/BNU-550/WebApps21/wiki/09-Student-Teams)
+2. [Teams List Day 13:00 to 16:00](https://github.com/BNU-550/WebApps21/wiki/13-Student-Teams)
 
 3. [CW1 Marking Scheme](https://github.com/BNU-550/WebApps21/wiki/CW1-Marking)
 3. [CW2 Marking Scheme](https://github.com/BNU-550/WebApps21/wiki/CW2-Marking)
