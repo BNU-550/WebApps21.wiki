@@ -1,4 +1,4 @@
-# CO550 Day @ 9:00 Student Teams 2022
+# Student Morning Teams 2022
 ## Team Name: Team 01
 | Name | Attendance  | Job Role | 
 |------|:-----------:|----------|
