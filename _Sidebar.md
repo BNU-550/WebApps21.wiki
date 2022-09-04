@@ -8,3 +8,5 @@
 [Assessment CW1](https://github.com/BNU-550/WebApps21/wiki/CW1-Marking)    
 [Assessment CW2](https://github.com/BNU-550/WebApps21/wiki/CW2-Marking)    
 
+# Resources
+[ASP.NET Core 6](https://github.com/BNU-550/WebApps21/wiki/ASP-Resources)
