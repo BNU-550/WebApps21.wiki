@@ -17,7 +17,9 @@
 
 ### Blazor Websites
 [Blazor University](https://blazor-university.com/)     
-[]
+[Learn Blazor](https://learn-blazor.com/index.htm)     
+[Microsoft Blazor Documentation](https://docs.microsoft.com/en-us/dotnet/architecture/blazor-for-web-forms-developers/)    
+
 ### YouTube Videos for Blazor
 I have found 3 sets of YouTube tutorials on how to use Blazor
 
