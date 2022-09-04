@@ -15,7 +15,7 @@ This page contains some useful face-to-face lesson or online session recordings
 ## Week 5
 * [ASP-Razor-Contoso Demonstration Stage 1](https://youtu.be/wpMTF5e3MSM)     
 * [ASP-MVC-Contoso Demonstration Stage 1](https://youtu.be/vPUGZELyy9c)    
-* [Week 5 What is in LogBooks 1 - 5 and the Project Design](https://youtu.be/bRMkyw3SQBg)
+* [What is in LogBooks 1 - 5 and the Project Design](https://youtu.be/bRMkyw3SQBg)
 
 ## Week 6
 * [Contoso Stage 2: Using related data in a Details page (razor and mvc)](https://youtu.be/vdXzMydqIz0)
