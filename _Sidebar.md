@@ -12,8 +12,8 @@
 [LogBook 1](https://github.com/BNU-550/WebApps21/wiki/LogBook1)     
 [LogBook 2](https://github.com/BNU-550/WebApps21/wiki/LogBook2)     
 [LogBook 3](https://github.com/BNU-550/WebApps21/wiki/LogBook3)     
-[LogBook 4](https://github.com/BNU-550/WebApps21/wiki/LogBook-4)     
-[LogBook 5](https://github.com/BNU-550/WebApps21/wiki/LogBook-5)    
+[LogBook 4](https://github.com/BNU-550/WebApps21/wiki/LogBook4)     
+[LogBook 5](https://github.com/BNU-550/WebApps21/wiki/LogBook5)    
 
 # Resources
 [Recorded Videos](https://github.com/BNU-550/WebApps21/wiki/Recorded-Videos)    
