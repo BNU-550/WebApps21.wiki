@@ -5,6 +5,6 @@ The logbooks contain a series of practical and theoretical tasks focussed on usi
 | 01   | Git, Bootstrap and design patterns  | 10%  |
 | 02   | Simple Razor Pages example | 20%  |
 | 03   | 4 Microsoft Tutorials (Movies & Contoso) with CRUD pages| 20%  |
-| 04   | Contoso related data, sorting, filtering, paging | 25%  |
+| 04   | Contoso part 2, related data, sorting, filtering, paging | 25%  |
 | 05   | Blazor Shopping basket | 25%  |
 |    | TOTAL MARKS | 100%  |
