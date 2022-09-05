@@ -1,4 +1,4 @@
-# CO550 LogBook 2 (20% of LogBook Marks)
+# CO550 LogBook 2 (20%)
 
 ## Task 1 Razor Pages Movies (8 Marks)
 
