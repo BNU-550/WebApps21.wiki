@@ -1,6 +1,4 @@
-# ASP.NET Web Applications
-Logbook 1 (Unit 2)
-
+# CO550 LogBook 1 (10% of LogBook Marks)
 
 ## Task 1 (4 marks)
 
