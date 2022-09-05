@@ -1,5 +1,5 @@
 # CW1 Project Design Marking
-## CW1 Mark Scheme (100%)
+## CW1 Mark Scheme (35%)
 
 | Project Deliverable  | Minimum | Max Mark |
 | -------------------- |---------|:----:|
@@ -11,6 +11,8 @@
 | Class Diagrams       | 6 Classes | 10  |
 | UI Designs (wireframes)  | 6 Pages/Views |  10  |
 | Extra Designs        | 2 Designs | 10  |
+| TOTAL MARKS          |           | 100 |
+
 ## Engagement Reduction
 Each team must hold one meeting in class or online each week.
 If a team member is absent for some weeks the following marks reduction may apply
