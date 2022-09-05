@@ -12,10 +12,10 @@
 [PHP versus ASP.NET: How to choose the right one](https://www.pixelcrayons.com/blog/php-vs-asp-net-how-to-choose-the-right-one/)
 
 ## Guide to using Blazor
-### Microsoft Tutorials for Blazor
-[Blazor with Data](https://docs.microsoft.com/en-gb/learn/modules/interact-with-data-blazor-web-apps/5-exercise-access-data-from-blazor-components)      
+### Tutorials for Blazor
+[Microsoft Blazor with Data](https://docs.microsoft.com/en-gb/learn/modules/interact-with-data-blazor-web-apps/5-exercise-access-data-from-blazor-components)      
 [Microsoft Blazor Documentation](https://docs.microsoft.com/en-us/dotnet/architecture/blazor-for-web-forms-developers/)    
-
+[Blazor School Intro to Blazor Server](https://blazorschool.com/tutorial/blazor-server/dotnet6/introduction-278815)      
 ### Other Blazor Websites
 [Blazor University](https://blazor-university.com/)     
 [Learn Blazor](https://learn-blazor.com/index.htm)     
