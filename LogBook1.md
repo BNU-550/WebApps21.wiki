@@ -1,4 +1,4 @@
-# CO550 LogBook 4 (20%)
+# CO550 LogBook 1 (20%)
 
 ## Question 1 (12 marks) – Explain Git
 1. What is it?
@@ -19,7 +19,7 @@ Why it is useful for building web interface layouts. How many columns is the boo
 
 [INSERT ANSWER HERE]
 
-## Question 4 (2 mark) – User Sign Up and Login
+## Question 4 (2 mark) – User Registration and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
 [INSERT ANSWER HERE]
@@ -34,11 +34,11 @@ Explain why it would not be advantageous to build your own user registration and
 
 [INSERT ANSWER HERE]
 
-## Question 6 (8 marks) – demonstrate your understanding of MVC
+## Question 6 (8 marks) – demonstrate your understanding of the following concepts
 
-a) Explain the different roles of Models, Views, and Controllers in the MVC paradigm. 
-b) Where should your business logic predominantly reside (Models, Views, or Controllers)?
-c) Can you use C# code in your Views? (yes/no – and then explain)
-d) Explain the MVVM design pattern used by Razor Pages
+1. MVC design pattehr and the different roles of Models, Views, and Controllers. 
+2. Razor syntax, Using C# mixed with html in your Views/Pages?
+3. The MVVM design pattern used by Razor Pages
+4. Explain Dependancy Injection
 
 [INSERT ANSWERS HERE]
