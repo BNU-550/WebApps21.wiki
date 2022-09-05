@@ -1,4 +1,4 @@
-# ASP.Net Web Applications
+# CO550 LogBook 2 (20% of LogBook Marks)
 
 ## Task 1 Razor Pages Movies (8 Marks)
 
