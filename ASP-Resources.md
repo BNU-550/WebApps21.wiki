@@ -19,7 +19,9 @@
 ### Other Blazor Websites
 [Blazor University](https://blazor-university.com/)     
 [Learn Blazor](https://learn-blazor.com/index.htm)     
+[Blazor School](https://blazorschool.com)      
 
+Tran, Huy. Blazor Server .NET 6 Fundamentals (p. 1). Blazor School. Kindle Edition. )
 ### YouTube Videos for Blazor
 I have found 3 sets of YouTube tutorials on how to use Blazor
 
