@@ -34,7 +34,7 @@ Provide evidence for the following in the form of screenshots:
 
 ## Task 5 (20 marks) – Tutorial Work
 
-[Complete the steps outlined on the ASP.NET Razor Pages tutorial – steps 4-5:](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/migrations?view=aspnetcore-6.0&tabs=visual-studio)
+[Complete the steps outlined on the ASP.NET Razor Pages tutorial – Part 4:](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/migrations?view=aspnetcore-6.0&tabs=visual-studio)
 
 •	Migrations
 •	Create a complex data model
@@ -45,7 +45,7 @@ Migrations:
 -	Database successfully dropped
 -	Initial migration successfully created
 
-[Complex data model Part 5:](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/complex-data-model?view=aspnetcore-6.0&tabs=visual-studio)      
+[Complex Data Models Part 5:](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/complex-data-model?view=aspnetcore-6.0&tabs=visual-studio)      
 -	Demonstrate the addition of data annotations on the model
 -	Show that times are no longer visible on the Student listings for “Enrollment date”
 -	Show client-side validation working on the Create New Student page
