@@ -19,7 +19,20 @@ their enrolled course details on the one page/view
 
 Explain what over posting is and how to protect against it.
 
-## Task 4 (20 marks) – Tutorial Work
+## Task 4 (20 marks) – Sort, Filter, Paging and Group
+
+Complete all the steps outlined on the ASP.NET Contoso tutorial third step here: (you can choose MVC or Razor Pages)
+
+Provide evidence for the following in the form of screenshots:
+
+-	Sorting students
+-	Searching or filtering students
+-	Paging the student results
+-	Student statistics page
+
+[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+
+## Task 5 (20 marks) – Tutorial Work
 
 Complete the steps outlined on the ASP.NET Razor Pages tutorial – steps 4-5:
 
@@ -43,15 +56,3 @@ Complex data model:
 
 [INSERT SCREENSHOTS FOR EACH POINT ABOVE]
 
-## Task 5 (20 marks) – Sort, Filter, Paging and Group
-
-Complete all the steps outlined on the ASP.NET Contoso tutorial third step here: (you can choose MVC or Razor Pages)
-
-Provide evidence for the following in the form of screenshots:
-
--	Sorting students
--	Searching or filtering students
--	Paging the student results
--	Student statistics page
-
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
