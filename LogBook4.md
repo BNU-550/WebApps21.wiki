@@ -34,7 +34,7 @@ Provide evidence for the following in the form of screenshots:
 
 ## Task 5 (20 marks) – Tutorial Work
 
-Complete the steps outlined on the ASP.NET Razor Pages tutorial – steps 4-5:
+[Complete the steps outlined on the ASP.NET Razor Pages tutorial – steps 4-5:](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/migrations?view=aspnetcore-6.0&tabs=visual-studio)
 
 •	Migrations
 •	Create a complex data model
