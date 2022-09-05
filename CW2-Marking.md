@@ -16,6 +16,7 @@ Your third year project report is typical of academic formal reports.
 | Report: Team Evaluation  | Tutor  | 10  |
 | Feature Demonstration  | Tutor | 20  |
 | Feature Demonstration  | Students |  20  |
+| <strong>TOTAL MARKS</strong>|     | <strong>100</strong> |
 
 ## Engagement Reduction
 Each team must hold one meeting in class or online each week.       
