@@ -40,6 +40,10 @@ The following videos compare the main ways of developing mobile apps
 [Best mobile development language 2022](https://www.youtube.com/watch?v=QSRS0YrsEN0&ab_channel=AndrewHoffman)     
 [WebAssembly / Blazor Are The Future Of Web Development...DONT MISS OUT!](https://www.youtube.com/watch?v=7MmREBoO07o&ab_channel=CoderFoundry)      
 
+## Derek Blazor Videos
+[Introduction to Blazor](https://youtu.be/j7QOrQgWBQE)    
+[Creating Blazor Components (ProductList)](https://youtu.be/kYOZLwxgwuQ)     
+
 ## Working with Images
 [Working with Images in an ASP.NET Web Pages (Razor) Site](https://docs.microsoft.com/en-us/aspnet/web-pages/overview/ui-layouts-and-themes/9-working-with-images)
 
