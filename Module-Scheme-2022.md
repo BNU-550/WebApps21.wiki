@@ -3,4 +3,4 @@
 |:-------:|:--------:|-------------------------|--------------------------|-----------------------|
 |    01   | 29th Sep | Introduction to ASP.NET | CW1: Team Project Design |                       |
 |    02   |  6th Oct | ASP.NET Razor Pages     | CW2a: ASP.NET Logbooks   | Project feature list  |
-|    03   | 13th Oct | ASP.NET Razor Pages     |    | Project Background <br/> Use Case Diagram  |
+|    03   | 13th Oct | Database Modelling     |    | Project Background <br/> Use Case Diagram  |
