@@ -3,15 +3,7 @@
 This wiki contains some additional resources for CO550, including the LogBooks for one of the assessments.    
 It also contains the list of teams for the team project.
 
-[MS Teams URL for Day Lesson Room Gx.xx @ 9:00-12:00]()     
-[MS Teams URL for Day Lesson Room Gx.xx @ 13:00-16:00]()
-
-[Online Teams Meetings 2022](https://github.com/BNU-550/WebApps21/wiki/Online-Team-Meetings)      
-
 ## Assessment CW1 Project Design & CW2b Project Implementation
-
-* [Teams List Day 9:00 to 12:00](https://github.com/BNU-550/WebApps21/wiki/09-Student-Teams)
-* [Teams List Day 13:00 to 16:00](https://github.com/BNU-550/WebApps21/wiki/13-Student-Teams)
 
 * [CW1 Marking Scheme](https://github.com/BNU-550/WebApps21/wiki/CW1-Marking)
 * [CW2 Marking Scheme](https://github.com/BNU-550/WebApps21/wiki/CW2-Marking)
