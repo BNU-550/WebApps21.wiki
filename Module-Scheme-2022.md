@@ -8,7 +8,7 @@
 |    04   | 20th Oct | Movie Razor Pages/MVC     |  Logbook 3  | Use Case Specifications |
 |    05   | 27th Oct | Contoso Razor Pages/MVC   |  Logbook 4  | Class Diagram/ERD   |
 |    06   | 03th Nov | CW1 Assessment Workshop   |    | CW1 Due Date 04/10/22  |
-|    07   | 10th Nov | Review Db Design, Start Coding Models | CW2b Project Implementation   |   |
+|    07   | 10th Nov | Review Db Design <br/> Start Coding Models | CW2b Project Implementation   |   |
 |    08   | 17th Nov | Database Migrations       |    |   |
 |    09   | 24th Nov | Complex Data Models       |    |   |
 |    10   | 01st Dec | Customising Pages         |    | CW2a Due Date  |
