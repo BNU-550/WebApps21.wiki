@@ -59,7 +59,7 @@ Screenshot your code and working UI where appropriate
 
 Complete Step 1 of the ASP.NET Core MVC Contoso tutorial here:
 
-ASP.NET Core 5.0 MVC Contoso Tutorial 
+[ASP.NET Core 6.0 MVC Contoso Tutorial](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/intro?view=aspnetcore-6.0)
 
 Provide suitable evidence in the form of screenshots that you have:
 5. Successfully setup the ASP.NET core web app
