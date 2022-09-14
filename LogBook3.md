@@ -4,7 +4,7 @@
 
 Complete Step 1-3 of the ASP.NET Core Razor Pages Movies tutorial here:
 
-[ASP.NET Core 5.0 Razor Pages Movies Tutorial](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/razor-pages/?view=aspnetcore-5.0)     
+[ASP.NET Core 6.0 Razor Pages Movies Tutorial](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/razor-pages/?view=aspnetcore-6.0)     
 
 Provide suitable evidence in the form of screenshots that you have:
 
@@ -23,7 +23,7 @@ Screenshot your code and working UI where appropriate
 
 Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
 
-[ASP.NET Core 5.0 MVC Movies Tutorial](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/first-mvc-app/start-mvc?view=aspnetcore-5.0&tabs=visual-studio)     
+[ASP.NET Core 6.0 MVC Movies Tutorial](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/first-mvc-app/start-mvc?view=aspnetcore-5.0&tabs=visual-studio)     
 
 Provide suitable evidence in the form of screenshots that you have:
 1. Created an MVC App
