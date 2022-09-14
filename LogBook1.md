@@ -36,7 +36,7 @@ Explain why it would not be advantageous to build your own user registration and
 
 ## Question 6 (8 marks) – demonstrate your understanding of the following concepts
 
-1. MVC design pattehr and the different roles of Models, Views, and Controllers. 
+1. MVC design pattern and the different roles of Models, Views, and Controllers. 
 2. Razor syntax, Using C# mixed with html in your Views/Pages?
 3. The MVVM design pattern used by Razor Pages
 4. Explain Dependancy Injection
