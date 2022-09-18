@@ -10,11 +10,11 @@ It also contains the list of teams for the team project.
 
 ## Assessment CW2a ASP.NET Core 6.0 LogBooks
 
-1. [LogBook 1](https://github.com/BNU-550/WebApps21/wiki/LogBook-1)
-2. [LogBook 2](https://github.com/BNU-550/WebApps21/wiki/LogBook-2)
-3. [LogBook 3](https://github.com/BNU-550/WebApps21/wiki/LogBook-3)
-4. [LogBook 4](https://github.com/BNU-550/WebApps21/wiki/LogBook-4)
-5. [LogBook 5](https://github.com/BNU-550/WebApps21/wiki/LogBook-5)
+1. [LogBook 1](https://github.com/BNU-550/WebApps21/wiki/LogBook1)
+2. [LogBook 2](https://github.com/BNU-550/WebApps21/wiki/LogBook2)
+3. [LogBook 3](https://github.com/BNU-550/WebApps21/wiki/LogBook3)
+4. [LogBook 4](https://github.com/BNU-550/WebApps21/wiki/LogBook4)
+5. [LogBook 5](https://github.com/BNU-550/WebApps21/wiki/LogBook5)
 
 ## Displaying Products to Customers
 ~~~java
