@@ -9,7 +9,7 @@
 | Use Case Documentation  | 6 Documented | 10  |
 | ERD Diagrams         | 6 Entities | 20  |
 | Class Diagrams       | 6 Classes | 10  |
-| UI Designs (wireframes)  | 6 Pages/Views |  10  |
+| User Stories  | 6 Stories |  10  |
 | Extra Designs        | 2 Designs | 10  |
 | <strong>TOTAL MARKS</strong>          |           | <strong>100</strong> |
 
