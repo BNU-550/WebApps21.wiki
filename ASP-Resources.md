@@ -42,7 +42,8 @@ The following videos compare the main ways of developing mobile apps
 
 ## Derek Blazor Videos
 [Introduction to Blazor](https://youtu.be/j7QOrQgWBQE)    
-[Creating Blazor Components (ProductList)](https://youtu.be/kYOZLwxgwuQ)     
+[Blazor Components - Product List](https://youtu.be/kYOZLwxgwuQ)     
+[Dependancy Injection - Shopping Cart](https://youtu.be/XEJvM7Gg-kI)
 
 ## Working with Images
 [Working with Images in an ASP.NET Web Pages (Razor) Site](https://docs.microsoft.com/en-us/aspnet/web-pages/overview/ui-layouts-and-themes/9-working-with-images)
