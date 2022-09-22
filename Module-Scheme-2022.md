@@ -9,12 +9,12 @@
 |    05   | 27th Oct | Database Modelling |  Class Diagram/ERD | Logbook 3|
 |    06   | 03th Nov | CW1 Assessment Workshop   | Class Diagram/ERD | CW1 Due Date 04/10/22  |
 |    07   | 10th Nov | Review Db Design <br/> Start Coding Models | CW2b Project Implementation   |   |
-|    08   | 17th Nov | Database Migrations       | LogBook 4   |   |
-|    09   | 24th Nov | Complex Data Models       | LogBook 4   |   |
-|    10   | 01st Dec | Customising Pages         |    | CW2a Due Date  |
-|    11   | 08th Dec | Blazor                    |    |   |
-|    12   | 15th Dec | Team Project Workshop     |    |  |
+|    08   | 17th Nov | Database Migrations<br/> Complex Data Models | LogBook 4   |   |
+|    09   | 24th Nov | Blazor       | LogBook 5   | Logbook 4  |
+|    10   | 01st Dec | Customising Pages   |    | LogBook 5  |
+|    11   | 08th Dec | Team Project Workshop | Data Models & Database   | CW2a Due Date  |
+|    12   | 15th Dec | Team Project Workshop  | CRUD Pages   |  |
 |       |  |  VACATION | VACATION   | VACATION   |
-|    13   | 12th Jan |  Team Project workshop    |    |   |
+|    13   | 12th Jan |  Team Project workshop    | Public Pages   |   |
 |    14   | 19th Jan |  Project Demonstrations   |    |   |
 |    15   | 26th Jan |  Project Demonstrations   |    | CW2b Due Date  |
