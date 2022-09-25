@@ -8,7 +8,9 @@ Research and explain two advantages of using Blazor over ASP.NET MVC or Razor Pa
 
 ## Task 2 (16 marks) – Blazor Components
 
-Create a new Blazor Server project and add the following features
+Create a new Blazor Server project and add the following features.
+You may use Products the same as those used in your team project.
+
 1. A Product Model
 2. A Product Service
 3. A Product List Razor Component
