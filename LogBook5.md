@@ -17,5 +17,6 @@ Create a new Blazor Server project and add the following features
 6. A Shopping Cart Razor Component
 
 [INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOTS HERE]
+The products listed must be unique to yourself
 1. Product List Screen Shot
 2. Shopping Cart Screen Shot
