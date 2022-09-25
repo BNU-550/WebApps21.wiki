@@ -1,2 +1,21 @@
 # CO550 LogBook5 (20%)
 
+## Question 1 (4 marks) Blazor
+ 
+Research and explain two advantages of using Blazor over ASP.NET MVC or Razor Pages
+
+[INSERT ANSWER HERE]
+
+## Task 2 (12 marks) – Blazor Components
+
+Create a new Blazor Server project and add the following features
+1. A Product Model
+2. A Product Service
+3. A Product List Razor Component
+4. A Product View Razor Component
+5. A Shopping Cart Service
+6. A Shopping Cart Razor Component
+
+[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOTS HERE]
+1. Product List Screen Shot
+2. Shopping Cart Screen Shot
