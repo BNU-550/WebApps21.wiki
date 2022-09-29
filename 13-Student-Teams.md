@@ -18,8 +18,8 @@
 | Name | Attendance  | Job Role | 
 |------|:-----------:|----------|
 | Tomas | 0 |  Project Manager | 
-| Milena | 0 | Designer | 
-| Maarten | 0 | Lead Programmer | 
+| Milena | 0 | Lead Programmer | 
+| Maarten | 0 | Designer | 
 
 ## Team Name: Team 4
 | Name | Attendance  | Job Role | 
