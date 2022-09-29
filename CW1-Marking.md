@@ -31,4 +31,4 @@ Each team member should be spending 3 hours in class, and up to 6 hours/week in 
 Time in class and time in any meetings held outside of class time should be added to the
 project tasks and hours list.
 
-If you miss a team meeting the Project Lead has the right to assign tasks for you to complete by the next week.
+If you miss a team meeting the Project Lead has the right to assign tasks for you to complete by the next week.  You must however be informed the same day by email.
