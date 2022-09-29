@@ -15,11 +15,14 @@
 
 ## Engagement Reduction
 Each team must hold one meeting in class or online each week.
-If a team member is absent for some weeks the following marks reduction may apply
+The Project Lead must record the hours for each of the tasks
+assigned to each team member.  Ideally each team member should
+have contributed 33% of the total time.  If they have contributed
+less than that then their marks will be reduced as follows:-
 
-*	5 out of 6 - No adjustment
-*	4 out of 6 - 5% reduction.
-*	3 out of 6 - 10% reduction
-*	4 out of 6 - 20% reduction
-*	5 out of 6 - 50% reduction
-*	6 out of 6 - 100% reduction
+*	>25% - No adjustment
+*	>20 to <= 25% marks will be reduced by 10%
+*	>15% to < 20% marks will be reduced by 20%
+*	>10% to < 15% marks will be reduced by 30%
+*	>5% to < 10% marks will be reduced by 50%
+*	<5% marks will be reduced to 0
