@@ -1,14 +1,14 @@
 # Student Morning Teams 2022
-## Team Name: Team 01
+## Team Name: Team 1
 | Name | Attendance  | Job Role | 
 |------|:-----------:|----------|
-| Student 1 | 0 |  Project Manager | 
-| Student 2 | 0 | Designer | 
+| Alastair | 0 |  Project Manager | 
+| Jessica | 0 | Designer | 
 | Student 3 | 0 | Lead Programmer | 
 
-## Team Name: Team 01
+## Team Name: Team 2
 | Name | Attendance  | Job Role | 
 |------|:-----------:|----------|
-| Student 1 | 0 |  Project Manager | 
-| Student 2 | 0 | Designer | 
+| Jyoti | 0 |  Project Manager | 
+| Friend | 0 | Designer | 
 | Student 3 | 0 | Lead Programmer | 
