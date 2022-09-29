@@ -26,3 +26,7 @@ less than that then their marks will be reduced as follows:-
 *	>10% to < 15% marks will be reduced by 30%
 *	>5% to < 10% marks will be reduced by 50%
 *	<5% marks will be reduced to 0
+
+Each team member should be spending 3 hours in class, and up to 6 hours/week in their own time.
+Time in class and time in any meetings held outside of class time should be added to the
+project tasks and hours list.
