@@ -31,6 +31,6 @@
 ## Team Name: Team 5
 | Name | Attendance  | Job Role | 
 |------|:-----------:|----------|
-| Ethan | 0 |  Project Manager | 
-| Jesse | 0 | Designer | 
-| Student 3 | 0 | Lead Programmer | 
+| Stefan | 0 |  Project Manager | 
+| Akes | 0 | Designer | 
+| Ben | 0 | Lead Programmer | 
