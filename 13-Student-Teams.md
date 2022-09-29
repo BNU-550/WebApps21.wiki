@@ -24,6 +24,13 @@
 ## Team Name: Team 4
 | Name | Attendance  | Job Role | 
 |------|:-----------:|----------|
-| Tomas | 0 |  Project Manager | 
-| Milena | 0 | Designer | 
-| Maarten | 0 | Lead Programmer | 
+| Ethan | 0 |  Project Manager | 
+| Jesse | 0 | Designer | 
+| Student 3 | 0 | Lead Programmer | 
+
+## Team Name: Team 5
+| Name | Attendance  | Job Role | 
+|------|:-----------:|----------|
+| Ethan | 0 |  Project Manager | 
+| Jesse | 0 | Designer | 
+| Student 3 | 0 | Lead Programmer | 
