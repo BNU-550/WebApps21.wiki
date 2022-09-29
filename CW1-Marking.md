@@ -30,3 +30,5 @@ less than that then their marks will be reduced as follows:-
 Each team member should be spending 3 hours in class, and up to 6 hours/week in their own time.
 Time in class and time in any meetings held outside of class time should be added to the
 project tasks and hours list.
+
+If you miss a team meeting the Project Lead has the right to assign tasks for you to complete by the next week.
