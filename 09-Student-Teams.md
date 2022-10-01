@@ -10,5 +10,8 @@
 | Name | Attendance  | Job Role | 
 |------|:-----------:|----------|
 | Jyoti | 0 |  Project Manager | 
-| Friend | 0 | Designer | 
+| Narinder | 0 | Designer | 
 | Student 3 | 0 | Lead Programmer | 
+
+## Not in a Team
+* Roshan
