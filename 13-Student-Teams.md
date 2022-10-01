@@ -34,3 +34,10 @@
 | Stefan | 0 |  Project Manager | 
 | Akes | 0 | Designer | 
 | Ben | 0 | Lead Programmer | 
+
+## Not in a Team
+* Alexander C
+* Brian R
+* Kian R
+* Kyle W
+* Nicora D
