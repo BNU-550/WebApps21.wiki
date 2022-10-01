@@ -12,7 +12,7 @@
 |------|:-----------:|----------|
 | Mohammed | 0 |  Project Manager | 
 | Arbaaz | 0 | Designer | 
-| Student 3 | 0 | Lead Programmer | 
+|  | 0 | Lead Programmer | 
 
 ## Team Name: Team 3
 | Name | Attendance  | Job Role | 
