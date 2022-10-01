@@ -26,7 +26,7 @@
 |------|:-----------:|----------|
 | Ethan | 0 |  Project Manager | 
 | Jesse | 0 | Designer | 
-| Student 3 | 0 | Lead Programmer | 
+|  | 0 | Lead Programmer | 
 
 ## Team Name: Team 5
 | Name | Attendance  | Job Role | 
@@ -35,9 +35,15 @@
 | Akes | 0 | Designer | 
 | Ben | 0 | Lead Programmer | 
 
+## Team Name: Team 6
+| Name | Attendance  | Job Role | 
+|------|:-----------:|----------|
+| Kyle | 0 |  Project Manager | 
+| Vince | 0 | Designer | 
+|  | 0 | Lead Programmer | 
+
 ## Not in a Team
 * Alexander C
 * Brian R
 * Kian R
-* Kyle W
 * Nicora D
