@@ -3,7 +3,6 @@
 [Module Scheme](https://github.com/BNU-550/WebApps21/wiki/Module-Scheme-2022)     
 [Morning Teams](https://github.com/BNU-550/WebApps21/wiki/09-Student-Teams)     
 [Afternoon Teams](https://github.com/BNU-550/WebApps21/wiki/13-Student-Teams)    
-[Online Team Meetings](https://github.com/BNU-550/WebApps21/wiki/Online-Team-Meetings)
 
 # Marking Schemes
 [Assessment CW1](https://github.com/BNU-550/WebApps21/wiki/CW1-Marking)    
