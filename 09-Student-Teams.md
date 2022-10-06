@@ -4,14 +4,14 @@
 |------|:-----------:|----------|
 | Alastair | 0 |  Project Manager | 
 | Jessica | 0 | Designer | 
-| Student 3 | 0 | Lead Programmer | 
+| Dwayne | 0 | Lead Programmer | 
 
 ## Team Name: Team 2
 | Name | Attendance  | Job Role | 
 |------|:-----------:|----------|
 | Jyoti | 0 |  Project Manager | 
 | Narinder | 0 | Designer | 
-| Student 3 | 0 | Lead Programmer | 
+| Roshan | 0 | Lead Programmer | 
 
 ## Not in a Team
-* Roshan
+* 
