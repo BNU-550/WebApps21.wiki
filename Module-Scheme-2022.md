@@ -6,7 +6,7 @@
 |    02   | 06th Oct | ASP.NET Razor Pages       | Logbook 2, Project Plan  | Project Feature List |
 |    03   | 13th Oct | Razor Pages/MVC Movies<br/>Data Modelling  | LogBook 3   | Project Background <br/> Use Case Diagram <br/> Logbook2 |
 |    04   | 20th Oct | Razor Pages/MVC Contoso |  Logbook 3  | Use Case Specifications |
-|    05   | 27th Oct | Database Modelling |  Class Diagram/ERD | Logbook 3|
+|    05   | 27th Oct | Database Design |  Class Diagram/ERD | Logbook 3|
 |    06   | 03th Nov | CW1 Assessment Workshop   | Class Diagram/ERD | CW1 Due Date 04/10/22  |
 |    07   | 10th Nov | Review Db Design <br/> Start Coding Models | CW2b Project Implementation   |   |
 |    08   | 17th Nov | Database Migrations<br/> Complex Data Models | LogBook 4   |   |
