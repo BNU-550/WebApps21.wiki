@@ -44,7 +44,7 @@ The following videos compare the main ways of developing mobile apps
 1. [Introduction to Blazor](https://youtu.be/j7QOrQgWBQE)    
 2. [Blazor Components - Product List](https://youtu.be/kYOZLwxgwuQ)     
 3. [Dependancy Injection - Shopping Cart](https://youtu.be/XEJvM7Gg-kI)
-4. [Shopping Items]()
+4. [Shopping Items](https://youtu.be/8SWJGoe_iqk)
 5. [Shopping Cart](https://youtu.be/xV7JYw0NJC0)
 
 ## Working with Images
