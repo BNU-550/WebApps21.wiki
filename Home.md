@@ -3,6 +3,13 @@
 This wiki contains some additional resources for CO550, including the LogBooks for one of the assessments.    
 It also contains the list of teams for the team project.
 
+## Microsoft ASP.NET Tutorials
+
+[Razor Pages Movies](https://learn.microsoft.com/en-gb/aspnet/core/tutorials/razor-pages/?view=aspnetcore-6.0)     
+[MVC Movies](https://learn.microsoft.com/en-gb/aspnet/core/tutorials/first-mvc-app/start-mvc?view=aspnetcore-6.0&tabs=visual-studio)    
+[Razor Pages Contoso](https://learn.microsoft.com/en-us/aspnet/core/data/ef-rp/intro?view=aspnetcore-6.0&tabs=visual-studio)    
+[MVC Contoso](https://learn.microsoft.com/en-us/aspnet/core/data/ef-mvc/?view=aspnetcore-6.0)    
+
 ## Assessment CW1 Project Design & CW2b Project Implementation
 
 * [CW1 Marking Scheme](https://github.com/BNU-550/WebApps21/wiki/CW1-Marking)
