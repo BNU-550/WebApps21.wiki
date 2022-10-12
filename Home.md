@@ -10,6 +10,13 @@ It also contains the list of teams for the team project.
 [Razor Pages Contoso](https://learn.microsoft.com/en-us/aspnet/core/data/ef-rp/intro?view=aspnetcore-6.0&tabs=visual-studio)    
 [MVC Contoso](https://learn.microsoft.com/en-us/aspnet/core/data/ef-mvc/?view=aspnetcore-6.0)    
 
+## Derek Blazor Videos
+1. [Introduction to Blazor](https://youtu.be/j7QOrQgWBQE)    
+2. [Blazor Components - Product List](https://youtu.be/kYOZLwxgwuQ)     
+3. [Dependancy Injection - Shopping Cart](https://youtu.be/XEJvM7Gg-kI)
+4. [Shopping Items](https://youtu.be/8SWJGoe_iqk)
+5. [Shopping Cart](https://youtu.be/xV7JYw0NJC0)
+
 ## Assessment CW1 Project Design & CW2b Project Implementation
 
 * [CW1 Marking Scheme](https://github.com/BNU-550/WebApps21/wiki/CW1-Marking)
