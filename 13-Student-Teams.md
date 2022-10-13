@@ -12,7 +12,7 @@
 |------|:-----------:|----------|
 | Mohammed | 0 |  Project Manager | 
 | Arbaaz | 0 | Designer | 
-|  | 0 | Lead Programmer | 
+| Brian | 0 | Lead Programmer | 
 
 ## Team Name: Team 3
 | Name | Attendance  | Job Role | 
@@ -44,6 +44,5 @@
 
 ## Not in a Team
 * Alexander C
-* Brian R
 * Kian R
 * Nicora D
