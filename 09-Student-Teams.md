@@ -4,7 +4,7 @@
 |------|:-----------:|----------|
 | Alastair | 0 |  Project Manager | 
 | Jessica | 0 | Designer | 
-| Dwayne | 0 | Lead Programmer | 
+|  | 0 |   | 
 
 ## Team Name: Team 2
 | Name | Attendance  | Job Role | 
@@ -14,4 +14,4 @@
 | Roshan | 0 | Lead Programmer | 
 
 ## Not in a Team
-* 
+* Dwayne Wilson
