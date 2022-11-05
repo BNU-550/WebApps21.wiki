@@ -1,20 +1,20 @@
 # Student Afternoon Teams 2022
 
-## Team Name: Team 1
+## Team Name: Team 3
 | Name | Attendance  | Job Role | 
 |------|:-----------:|----------|
 | Sudath | 0 |  Project Manager | 
 | James | 0 | Designer | 
 | Sam | 0 | Lead Programmer | 
 
-## Team Name: Team 2
+## Team Name: Team 4
 | Name | Attendance  | Job Role | 
 |------|:-----------:|----------|
 | Mohammed | 0 |  Project Manager | 
 | Arbaaz | 0 | Designer | 
 | Brian | 0 | Lead Programmer | 
 
-## Team Name: Team 3
+## Team Name: Team 5
 | Name | Attendance  | Job Role | 
 |------|:-----------:|----------|
 | Tomas | 0 |  Project Manager | 
