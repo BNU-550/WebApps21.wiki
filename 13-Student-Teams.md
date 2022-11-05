@@ -21,21 +21,22 @@
 | Milena | 0 | Lead Programmer | 
 | Maarten | 0 | Designer | 
 
-## Team Name: Team 4
+## Team Name: Team 6
 | Name | Attendance  | Job Role | 
 |------|:-----------:|----------|
 | Ethan | 0 |  Project Manager | 
 | Jesse | 0 | Designer | 
 |  | 0 | Lead Programmer | 
 
-## Team Name: Team 5
+## Team Name: Team 7
 | Name | Attendance  | Job Role | 
 |------|:-----------:|----------|
 | Stefan | 0 |  Project Manager | 
 | Akes | 0 | Designer | 
 | Ben | 0 | Lead Programmer | 
 
-## Team Name: Team 6
+## Team Name: Team 8
+
 | Name | Attendance  | Job Role | 
 |------|:-----------:|----------|
 | Kyle | 0 |  Project Manager | 
