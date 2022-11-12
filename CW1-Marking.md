@@ -20,21 +20,23 @@ assigned to each team member.  Ideally each team member should
 have contributed 33% of the total time.  If they have contributed
 less than that then their marks will be reduced as follows:-
 ### Teams of 3
-*	> 25% - No adjustment
-*	> 20% to <= 25% marks will be reduced by 10%
-*	> 15% to < 20% marks will be reduced by 20%
-*	> 10% to < 15% marks will be reduced by 30%
-*	> 5% to < 10% marks will be reduced by 50%
-*	< 5% marks will be reduced to 0
+| Share | Reduction |
+|:-----:|:-----:|
+| <= 33% | 0%  |
+| <= 25% | 10% |
+| < = 20% | 20% |
+| <= 15% | 30% |
+| <= 10% | 50% |
+| <= 5% | 0 Marks |
 ### Teams of 2
 | Share | Reduction |
-|-----|-----|
-| 33% | 0%  |
-| 25% | -10% |
-| 20% | 20% |
-| 15% | 30% |
-| 10% | 50% |
-| 5% | -100% |
+|:-----:|:-----:|
+| 50% | 0%  |
+| <= 38% | 10% |
+| <= 30% | 20% |
+| <= 23% | 30% |
+| <= 15% | 50% |
+| <= 8% | 0 Marks |
 
 
 Each team member should be spending 3 hours in class, and up to 6 hours/week in their own time.
