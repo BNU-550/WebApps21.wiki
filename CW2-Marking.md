@@ -31,3 +31,15 @@ less than that then their marks will be reduced as follows:-
 | <= 25% | 10% |
 | < = 20% | 20% |
 | <= 15% | 30% |
+
+### Teams of 2
+| Share | Reduction |
+|:-----:|:-----:|
+| 50% | 0%  |
+| <= 38% | 10% |
+| <= 30% | 20% |
+| <= 23% | 30% |
+| <= 15% | 50% |
+| <= 8% | 0 Marks |
+
+Each team member should be spending 3 hours in class, and up to 6 hours/week in their own time.
