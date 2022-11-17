@@ -93,6 +93,6 @@ Research the following concepts and explain in your own words what they are and 
 
 ## Question 7 (2 mark): 
 
-Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
+Which of the approaches are we using in the ASP.NET tutorials?
 
 [INSERT ANSWER HERE]
