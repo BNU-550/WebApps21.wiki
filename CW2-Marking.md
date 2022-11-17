@@ -19,12 +19,15 @@ Your third year project report is typical of academic formal reports.
 | <strong>TOTAL MARKS</strong>|     | <strong>100</strong> |
 
 ## Engagement Reduction
-Each team must hold one meeting in class or online each week.       
-If a team member is absent for some weeks the following marks reduction may apply
-
-*	 2 out of 12 - No adjustment
-*	 4 out of 12 - 10% reduction.
-*	 6 out of 12 - 20% reduction
-*	 8 out of 12 - 30% reduction
-*	10 out of 12 - 50% reduction
-*	12 out of 12 - 100% reduction
+Each team must hold one meeting in class or online each week.
+The Project Lead must record the hours for each of the tasks
+assigned to each team member.  Ideally each team member should
+have contributed 33% of the total time.  If they have contributed
+less than that then their marks will be reduced as follows:-
+### Teams of 3
+| Share | Reduction |
+|:-----:|:-----:|
+| <= 33% | 0%  |
+| <= 25% | 10% |
+| < = 20% | 20% |
+| <= 15% | 30% |
