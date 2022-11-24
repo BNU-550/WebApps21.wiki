@@ -26,3 +26,10 @@ You may use Products the same as those used in your team project.
 The products listed must be unique to yourself
 1. Product List Screen Shot
 2. Shopping Cart Screen Shot
+
+## Derek Blazor Videos
+1. [Introduction to Blazor](https://youtu.be/j7QOrQgWBQE)    
+2. [Blazor Components - Product List](https://youtu.be/kYOZLwxgwuQ)     
+3. [Dependancy Injection - Shopping Cart](https://youtu.be/XEJvM7Gg-kI)
+4. [Shopping Items](https://youtu.be/8SWJGoe_iqk)
+5. [Shopping Cart](https://youtu.be/xV7JYw0NJC0)
