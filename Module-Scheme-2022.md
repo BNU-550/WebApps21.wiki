@@ -12,7 +12,7 @@
 |    08   | 17th Nov | Database Migrations<br/> Complex Data Models | LogBook 4   |   |
 |    09   | 24th Nov | Blazor Components 1 | LogBook 5   | Logbook 4  |
 |    10   | 01st Dec | Blazor Components 2   |    | LogBook 5  |
-|    11   | 08th Dec | Team Project Workshop | Data Models & Database   | CW2a Due Date  |
+|    11   | 08th Dec | Team Project Workshop | Data Models & Database   | CW2a Due Date Friday 9th |
 |    12   | 15th Dec | Team Project Workshop  | CRUD Pages   |  |
 |       |  |  VACATION | VACATION   | VACATION   |
 |    13   | 12th Jan |  Team Project workshop    | Public Pages   |   |
