@@ -23,13 +23,8 @@ This page contains some useful face-to-face lesson or online session recordings
 ## Week 8
 * [MVC Contoso Stage 3 Sorting, Searching...](https://youtu.be/vCfeG6q8-Y8)      
 * [Razor Contoso Stage 3 Sorting, Searching...](https://youtu.be/e_LBbWI8qSM)
-
-## Week 9
-* [LogBook5: Complex Data Model Part 1 Many-to-Many Relationships](https://youtu.be/JXUaZ0ZjzEM)
-* [LogBook5: Complex Data Model Part 2 Inheritance Relationships](https://youtu.be/XBhXxWb-E6Q)
-
-## Week 10
 * [9:00 Session - How to seed the Database](https://youtu.be/HHksDwUHhDw)
+
 ## Week 11
 * [EXPF Team Separating Staff from Customers](https://youtu.be/nuw1ggjXzBc)
 
