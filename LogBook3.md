@@ -84,7 +84,7 @@ Explain one benefit of using the Entity Framework (EF) approach instead of direc
 
 Research the following concepts and explain in your own words what they are and how they differ from each other 
 - Database First
-- Model First
+- Model First (creating an ERD Diagram first)
 - Code First
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
