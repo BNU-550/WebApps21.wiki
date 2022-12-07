@@ -1,4 +1,4 @@
-# CO550 LogBook 2 (10%)
+# CO550 LogBook 2 (20%)
 
 ## Task 1 (4 marks)
 
