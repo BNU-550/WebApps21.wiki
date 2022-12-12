@@ -15,6 +15,7 @@
 [LogBook 4](https://github.com/BNU-550/WebApps21/wiki/LogBook4)     
 [LogBook 5](https://github.com/BNU-550/WebApps21/wiki/LogBook5)    
 
+[Grades](https://github.com/BNU-550/WebApps21/wiki/Grade-Distribution)
 # Resources
 [Recorded Videos](https://github.com/BNU-550/WebApps21/wiki/Recorded-Videos)    
 [ASP.NET Core 6](https://github.com/BNU-550/WebApps21/wiki/ASP-Resources)     
