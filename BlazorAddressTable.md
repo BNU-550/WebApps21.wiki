@@ -14,7 +14,7 @@ Make sure that you put a using directive to all your folders
 @using BlazorShoes.Shared
 @using BlazorShoes.Controllers
 ```
-## Dependancy Injection
+## Dependency Injection
 Your AddressService or your AddressesControler must be injected into the table
 
 ```razor
