@@ -1,5 +1,24 @@
 # Blazor CRUD Components
 Blazor has no scaffolding for creating the CRUD pages, so this is a guide how to create suitable Blazor Components to fulfill these functions
 
+## Adding a DbInitialiser
+This is the same as MVC and Razor pages.  To call the DbInitialiser add the following code just before app.Run()
+```c#
+// Initialize the database
+
+var scopeFactory = app.Services.GetRequiredService<IServiceScopeFactory>();
+
+using (var scope = scopeFactory.CreateScope())
+{
+    var db = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
+
+    db.Database.EnsureCreated();
+    SeedData.Initialise(db);
+}
+
+app.Run();
+```
+
 ## Step 1 Create a Web Service or API Controller
-[Creating a Web Service]()
+[Creating a Web Service]()       
+[Creating a Web API Controller](https://github.com/BNU-550/WebApps21/wiki/Web-API-Controller)
