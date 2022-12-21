@@ -56,3 +56,19 @@ Your AddressService or your AddressesControler must be injected into the table
     </tbody>
 </table>
 ```
+## Blazor Code 
+```c#
+@code
+{
+    public List<Address> Addresses { get; set; }
+
+    //private AddressesController controller;
+
+    protected override void OnInitialized()
+    {
+        Addresses = controller.GetAddresses();
+        //Addresses = addressService.GetAddresses();
+    }
+
+}
+```
