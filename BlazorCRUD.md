@@ -25,4 +25,10 @@ app.Run();
 
 ## Step 2 Create AddressesTable Razor Component
 This component does the same job as the CRUD Index method which lists the model as a table
-[Creating an Addresses Index]()
+
+[Creating an Addresses Index](https://github.com/BNU-550/WebApps21/wiki/BlazorAddressTable)
+
+## Step 3 Create Address Edit/Create
+The edit and create Address operations are very similar and can be combined into one Razor Component called UpsertAddress
+
+[Creating Upsert Address]()
