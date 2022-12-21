@@ -16,7 +16,8 @@ Make sure that you put a using directive to all your folders
 ```
 ## Dependancy Injection
 Your AddressService or your AddressesControler must be injected into the table
-```c#
+
+```razor
 @page "/Addresses/Index"
 @inject AddressService addressService
 @inject AddressesController controller;
@@ -37,4 +38,21 @@ Your AddressService or your AddressesControler must be injected into the table
         </tr>
     </thead>
     <tbody>
+    @foreach (var item in Addresses) 
+    {
+        <tr>
+            <td>@item.HouseNumber</td>
+            <td>@item.HouseName</td>
+            <td>@item.RoadName</td>
+            <td>@item.PostTown</td>
+            <td>@item.Postcode</td>
+            <td>
+                <a class="btn btn-success" href="/Addresses/Edit/@item.AddressId">Edit</a> 
+                <a class="btn btn-info" href="/Addresses/Details/@item.AddressId">View</a> 
+                <a class="btn btn-danger" href="/Addresses/Delete/@item.AddressId">Delete</a>
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>
 ```
