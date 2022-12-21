@@ -26,5 +26,6 @@
 [2021 Project Demos](https://github.com/BNU-550/WebApps21/wiki/CO550-Project-Demos)     
 
 # Blazor CRUD Pages
+[Blazor CRUD](https://github.com/BNU-550/WebApps21/wiki/BlazorCRUD)      
 [AddressService](https://github.com/BNU-550/WebApps21/wiki/AddressService)     
 [Addresses Index](https://github.com/BNU-550/WebApps21/wiki/BlazorAddressTable)
