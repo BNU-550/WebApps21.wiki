@@ -1,6 +1,6 @@
 # Blazor Address Service
 
-This service class will have methods for:-
+This service class will have CRUD methods for:-
 1. GetAllAddresses()
 2. GetAddress(int id)
 3. CreateAddress()
