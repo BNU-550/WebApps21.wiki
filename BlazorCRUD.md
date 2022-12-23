@@ -1,6 +1,7 @@
 # Blazor CRUD Components
 Blazor has no scaffolding for creating the CRUD pages, so this is a guide how to create suitable Blazor Components to fulfill these functions
 
+[The Blazor Source Code is found here!](https://github.com/sambaker149/BlazorShoes/tree/shoes)
 ## Adding a DbInitialiser
 This is the same as MVC and Razor pages.  To call the DbInitialiser add the following code just before app.Run()
 ```c#
