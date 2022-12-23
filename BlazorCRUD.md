@@ -35,7 +35,7 @@ This component has all the functionality for CRUD, all in the single page.  This
 This can be achieved by creating a separate Upsert Razor Component (Create/Update page)
 
 [Addresses Table Version 2](https://github.com/BNU-550/WebApps21/wiki/BlazorAddressTable2)
-## Step 4 Create Address Edit/Create
+## Step 4 Create <UpsertAddress> Razor Component
 The edit and create Address operations are very similar and can be combined into one Razor Component called <UpsertAddress>
 
 [Creating Upsert Address]()
