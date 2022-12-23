@@ -25,10 +25,16 @@ app.Run();
 [Creating a Web API Controller](https://github.com/BNU-550/WebApps21/wiki/Web-API-Controller)
 
 ## Step 2 Create AddressesTable Razor Component
-This component does the same job as the CRUD Index method which lists the model as a table
+This component does the same job as the CRUD Index method which just lists the Addresses as a table.
 
 [Creating an Addresses Index](https://github.com/BNU-550/WebApps21/wiki/BlazorAddressTable)
 
+## Step 3 Addresses Table Final Version
+This component has all the functionality for CRUD, all in the single page.  This would not work well if there are too many attributes in the model as you can only display a limited number of tbale columns across the screen.  Also there is no data validation when editing a table row.  This functionality might work used by staff, but is not sufficient when used by Customers.  Customers would need full data validation.
+
+This can be achieved by creating a separate Upsert Razor Component (Create/Update page)
+
+[]()
 ## Step 3 Create Address Edit/Create
 The edit and create Address operations are very similar and can be combined into one Razor Component called UpsertAddress
 
