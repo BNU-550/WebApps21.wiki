@@ -49,5 +49,96 @@ This is done using a Blazor EditForm<>
     </table>
     
 </EditForm>
+```
+## Listing all Addresses 
+This is performed using a table and html <input> elements
+
+```html
+<table class="table table-bordered">
+    <thead>
+        <tr class="bg-info">
+            <th class="text-center" style="width:100px;">House No</th>
+            <th>House Name</th>
+            <th>Road Name</th>
+            <th>Town</th>
+            <th>Postcode</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Addresses)
+        {
+            <tr>
+                <td class="text-center">
+                    <input @bind="item.HouseNumber" type="number" class="form-control" />
+                </td>
+                <td>
+                    <input @bind="item.HouseName" class="form-control" />
+                </td>
+                <td>
+                    <input @bind="item.RoadName" class="form-control" />
+                </td>
+                <td>
+                    <input @bind="item.PostTown" class="form-control" />
+                </td>
+                <td>
+                    <input @bind="item.Postcode" class="form-control" />
+                </td>
+                <td style="width:200px;">
+                    <input type="button" class="btn btn-success"
+                        @onclick="(() => UpdateAddress(item))" value="Update" />
+                    
+                    <input type="button" class="btn btn-danger"
+                        @onclick="(() => DeleteAddress(item.AddressId))" value="Delete"/>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+```
+## AddressTable Code
+```c#
+@code
+{
+    public List<Address> Addresses { get; set; }
+
+    private Address address { get; set; } = new();
+
+    //private AddressesController controller;
+
+    protected override void OnInitialized()
+    {
+        GetAddresses();
+    }
+
+    public void AddAddress()
+    {
+        addressService.CreateAddress(address);
+        GetAddresses();
+        this.StateHasChanged();
+    }
+
+    public void DeleteAddress(int id)
+    {
+        addressService.RemoveAddress(id);
+        GetAddresses();
+        this.StateHasChanged();
+    }
+
+    public void GetAddresses()
+    {
+        //  Addresses = controller.GetAddresses();
+        Addresses = addressService.GetAddresses();
+    }
+
+    public void UpdateAddress(Address newAddress)
+    {
+        addressService.UpdateAddress(newAddress);
+        GetAddresses();
+    }
+}
+```
+
+
 
 ```
