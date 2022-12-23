@@ -29,4 +29,5 @@
 [Blazor CRUD](https://github.com/BNU-550/WebApps21/wiki/BlazorCRUD)      
 [Address Service](https://github.com/BNU-550/WebApps21/wiki/AddressService)     
 [API Controller](https://github.com/BNU-550/WebApps21/wiki/Web-API-Controller)      
-[Addresses Index](https://github.com/BNU-550/WebApps21/wiki/BlazorAddressTable)
+[AddressTable 1](https://github.com/BNU-550/WebApps21/wiki/BlazorAddressTable)
+[AddressTable 2](https://github.com/BNU-550/WebApps21/wiki/BlazorAddressTable2)     
