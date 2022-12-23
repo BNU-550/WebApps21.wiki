@@ -5,7 +5,7 @@ The original address table just displayed the list of addresses as a table.  In 
 ![Address Table Version 2](https://github.com/BNU-550/WebApps21/blob/main/images/Blazor%20Address%20Table%202.png)
 
 ## Adding New Address
-This is done using a Blazor EditForm<>
+This is done using a Blazor <EditForm>, notice that DataAnnotations are enforced and there is a summary of any validation errors.
 
 ```html
 <EditForm Model="@address" OnValidSubmit="@AddAddress">
@@ -51,8 +51,7 @@ This is done using a Blazor EditForm<>
 </EditForm>
 ```
 ## Listing all Addresses 
-This is performed using a table and html <input> elements
-
+This is performed using a table and html <input> elements, but there is no enforcement of data annotations and therefore no data validation.  This could however be added by using html 5.
 ```html
 <table class="table table-bordered">
     <thead>
@@ -97,6 +96,8 @@ This is performed using a table and html <input> elements
 </table>
 ```
 ## AddressTable Code
+There List<Address> is loaded from the database using the Address Service or the Address Web API.
+The local address is used to add a new address.
 ```c#
 @code
 {
