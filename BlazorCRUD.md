@@ -34,7 +34,7 @@ This component has all the functionality for CRUD, all in the single page.  This
 
 This can be achieved by creating a separate Upsert Razor Component (Create/Update page)
 
-[]()
+[Addresses Table Version 2]()
 ## Step 3 Create Address Edit/Create
 The edit and create Address operations are very similar and can be combined into one Razor Component called UpsertAddress
 
