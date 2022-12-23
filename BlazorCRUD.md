@@ -1,3 +1,8 @@
+# Blazor Server CRUD Videos
+[Blazor Server CRUD with Web API (Database First Approach)](https://www.youtube.com/watch?v=lDLT4jBM3gY&ab_channel=CodingJackpot)     
+[Blazor Server CRUD without Web API (Database First Approach)](https://www.youtube.com/watch?v=gHL962D9JQQ&ab_channel=CodingJackpot)     
+[Blazor Cascading DropDown Lists](https://www.youtube.com/watch?v=hJgjN_nJlrc&ab_channel=CodingJackpot)     
+
 # Blazor CRUD Components
 Blazor has no scaffolding for creating the CRUD pages, so this is a guide how to create suitable Blazor Components to fulfill these functions
 
