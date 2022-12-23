@@ -1,4 +1,7 @@
 # Blazor Server CRUD Videos
+The videos below use the database first approach which is interesting, but it will work the same with code first approach.
+The code first approach in Blazor is identical in Razor Pages and MVC.
+
 [Blazor Server CRUD with Web API (Database First Approach)](https://www.youtube.com/watch?v=lDLT4jBM3gY&ab_channel=CodingJackpot)     
 [Blazor Server CRUD without Web API (Database First Approach)](https://www.youtube.com/watch?v=gHL962D9JQQ&ab_channel=CodingJackpot)     
 [Blazor Cascading DropDown Lists](https://www.youtube.com/watch?v=hJgjN_nJlrc&ab_channel=CodingJackpot)     
