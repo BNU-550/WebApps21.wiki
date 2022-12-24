@@ -1,5 +1,5 @@
 # Upsert (Create) Address
-Upsert covers adding a new address and updating an existing address.  This is a separate page (razor component)
+Upsert covers adding a new address and updating an existing address.  This is a separate page (razor component) which at the moment only does Create.  I will modify it to do both Create and Update soon.
 
 ![Create Address Page](https://github.com/BNU-550/WebApps21/blob/main/images/BlazorCreateAddress.png)
 
