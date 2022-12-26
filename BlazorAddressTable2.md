@@ -1,5 +1,7 @@
 # Address Table Stage 2
-The original address table just displayed the list of addresses as a table.  In stage 2 a Blazor EditForm<> has been used to provide inline Create, Edit and Delete without needing separate pages or a page refresh.
+The original address table just displayed the list of addresses as a table.  In stage 2 a Blazor EditForm<> has been used to provide inline Create, Edit and Delete without needing separate pages or a page refresh.  
+
+The blue edit buttons take the user to a separate AdddressUpsert page for add or edit.  The green buttons add or edit in this page.
 
 [The Blazor Source Code is found here!](https://github.com/sambaker149/BlazorShoes/tree/shoes)
 ## Final AddressTable
