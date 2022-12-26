@@ -1,12 +1,16 @@
 # Upsert (Create) Address
 Upsert covers adding a new address and updating an existing address.  This is a separate page (razor component) which at the moment only does Create.  I will modify it to do both Create and Update soon.
 
-![Create Address Page](https://github.com/BNU-550/WebApps21/blob/main/images/BlazorCreateAddress.png)
 
 ## HTML Code
 ```html
-@page "/Addresses/Create"
+![Create Address Page](https://github.com/BNU-550/WebApps21/blob/main/images/BlazorCreateAddress.png)
+```html
+@page "/addresses/create"
+@page "/addresses/edit/{id:int}"
+
 @inject AddressesController controller
+@inject AddressService addressService
 @inject NavigationManager navigationManager
 
 <div class="row mt-2 mb-5">
@@ -59,17 +63,45 @@ I used the API controller with async methods this time
 ```c#
 @code 
 {
+    [Parameter]
+    public int? id { get; set; }
+
     private Address address { get; set; } = new();
 
     // Default title and method.  Create or Update
 
     private string title { get; set; } = "Create";
-    private string method { get; set; } = "CreateAddress";
 
-    private async Task CreateAddress()
+    protected override async Task OnInitializedAsync()
     {
-        await controller.PostAddress(address);
+        if(id == null)
+        {
+            title = "Create";
+            address = new Address();
+        }
+        else
+        {
+            title = "Edit";
+            //address = await controller.GetAddress(Id.Value);
+            address = addressService.GetAddress(id.Value);
+        }
+    }
+
+    private void GotoAddressTable()
+    {
         navigationManager.NavigateTo("addresses");
+    }
+
+    private async Task UpsertAddress()
+    {
+        if(id == null)
+        {
+            await controller.PostAddress(address);
+        }
+        else
+            await controller.PutAddress(id.Value, address);
+
+        GotoAddressTable();
     }
 }
 ```
