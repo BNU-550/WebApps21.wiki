@@ -3,7 +3,7 @@ The original address table just displayed the list of addresses as a table.  In 
 
 [The Blazor Source Code is found here!](https://github.com/sambaker149/BlazorShoes/tree/shoes)
 ## Final AddressTable
-![Address Table Version 2](https://github.com/BNU-550/WebApps21/blob/main/images/Blazor%20Address%20Table%202.png)
+![Address Table Version 2](https://github.com/BNU-550/WebApps21/blob/main/images/Blazor%20Address%20Table%203.png)
 
 ## Adding New Address
 This is done using a Blazor <EditForm>, notice that DataAnnotations are enforced and there is a summary of any validation errors.
