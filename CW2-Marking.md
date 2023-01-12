@@ -43,3 +43,16 @@ less than that then their marks will be reduced as follows:-
 | <= 8% | 0 Marks |
 
 Each team member should be spending 3 hours in class, and up to 6 hours/week in their own time.
+
+## Implementation
+To obtain a first class mark I would expect to see in the demonstration the following per team member
+### Grade C
+1. Minimum of 2 Model classes fully annotated.
+2. Minimum of 2 Entities in the database seeded with at least 10 examples
+3. Minimum of 2 sets of CRUD pages that can be used to maintain the db entities
+### Grade B
+4. 
+### Grade A
+5. A page/view where the user can either sort, filter or search. (a team of 3 needs to do all three)
+6. 
+
