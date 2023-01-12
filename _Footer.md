@@ -1,1 +1,1 @@
-BNU CO550 Web Applications    |  Dr Derek Peacock   | 2022 Semester 1
+BNU CO550 Web Applications                          |  Dr Derek Peacock                               | 2022 Semester 1
