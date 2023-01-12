@@ -51,8 +51,8 @@ To obtain a first class mark I would expect to see in the demonstration the foll
 2. Minimum of 2 Entities in the database seeded with at least 10 examples
 3. Minimum of 2 sets of CRUD pages that can be used to maintain the db entities
 ### Grade B
-4. 
+4. 2 Features working which are usable by the customer (e.g. customers creating their account)
 ### Grade A
 5. A page/view where the user can either sort, filter or search. (a team of 3 needs to do all three)
-6. 
+6. Alternatively some other feature of moderate difficulty (e.g. image upload, shopping cart)
 
