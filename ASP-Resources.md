@@ -12,8 +12,12 @@
 [PHP versus ASP.NET: How to choose the right one](https://www.pixelcrayons.com/blog/php-vs-asp-net-how-to-choose-the-right-one/)
 
 
-## Working with Images
-[Working with Images in an ASP.NET Web Pages (Razor) Site](https://docs.microsoft.com/en-us/aspnet/web-pages/overview/ui-layouts-and-themes/9-working-with-images)
+## Image Upload
+[Git Repository Razor Pages File Upload Example](https://github.com/BNU-550/UploadFiles)    
+
+This can be adapted to work in MVC or Blazor.  The OnPost() method would be in the controller, and the ImageUploadService would be injected into the Controller or a Razor Component using dependancy injection.
+
+[YouTube Video on which it is based](https://www.youtube.com/watch?v=hcoKLORWbjY&ab_channel=SameerSaini)
 
 ## Authorisation with Roles
 You need to register at least two kinds of user, a customer that cannot access CRUD pages, and a member of staff who can
