@@ -19,6 +19,15 @@ This can be adapted to work in MVC or Blazor.  The OnPost() method would be in t
 
 [YouTube Video on which it is based](https://www.youtube.com/watch?v=hcoKLORWbjY&ab_channel=SameerSaini)
 
+## To display an image
+~~~c#
+    @if (Model.filePath != String.Empty)
+    {
+        <div class="result"><img src="@Model.filePath" alt="image" /></div>
+    }
+~~~
+Where Model.filePath contains something like "images/dog.png" and images is a folder in thr wwwroot folder.
+
 ## Authorisation with Roles
 You need to register at least two kinds of user, a customer that cannot access CRUD pages, and a member of staff who can
      
