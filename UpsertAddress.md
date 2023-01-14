@@ -59,6 +59,8 @@ Upsert covers adding a new address and updating an existing address.  This is a 
 ## C# Code
 I used the API controller with async methods this time
 
+[WebAPI Controller Scaffolded](https://github.com/sambaker149/BlazorShoes/blob/shoes/Controllers/AddressesController.cs)
+
 ```c#
 @code 
 {
