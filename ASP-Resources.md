@@ -29,18 +29,11 @@ This can be adapted to work in MVC or Blazor.  The OnPost() method would be in t
 Where Model.filePath contains something like "images/dog.png" and images is a folder in thr wwwroot folder.
 
 ## Authorisation with Roles
+
 You need to register at least two kinds of user, a customer that cannot access CRUD pages, and a member of staff who can
      
 ![ASP Users](https://github.com/BNU-550/WebApps21/blob/main/images/ASPNetUsers.png)
-~~~c#
-builder.Services.AddDatabaseDeveloperPageExceptionFilter();
 
-builder.Services.AddDefaultIdentity<IdentityUser>(options => options.SignIn.RequireConfirmedAccount = true)
-    .AddDefaultTokenProviders()
-    .AddRoles<IdentityRole>()
-    .AddRoleManager<RoleManager<IdentityRole>>()
-    .AddEntityFrameworkStores<ApplicationDbContext>();
-~~~
 Then add the role such as Staff or Admin      
  
 ![ASP Roles](https://github.com/BNU-550/WebApps21/blob/main/images/ASPNetRoles.png)   
@@ -51,7 +44,15 @@ Then add the linking table AspNetUerRoles linking the id of a user to the role i
 
 You need to modify startup.cs by AddRoleManager() and AddPolicy() as shown below
 
-![Startup.cs](https://github.com/BNU-550/WebApps21/blob/main/images/AddStaffPolicy.png)
+~~~c#
+builder.Services.AddDatabaseDeveloperPageExceptionFilter();
+
+builder.Services.AddDefaultIdentity<IdentityUser>(options => options.SignIn.RequireConfirmedAccount = true)
+    .AddDefaultTokenProviders()
+    .AddRoles<IdentityRole>()
+    .AddRoleManager<RoleManager<IdentityRole>>()
+    .AddEntityFrameworkStores<ApplicationDbContext>();
+~~~
 
 If you are using Razor Pages then you must add **[Authorize(Roles="Staff")]** to the C# class
 
