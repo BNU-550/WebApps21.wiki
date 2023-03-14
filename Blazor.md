@@ -13,7 +13,8 @@ Tran, Huy. Blazor Server .NET 6 Fundamentals (p. 1). Blazor School. Kindle Editi
 I have found 3 sets of YouTube tutorials on how to use Blazor
 
 [Beginners Guide to Blazor](https://www.youtube.com/watch?v=9BhbGbTsyeE&t=4s&ab_channel=dotNET)    
-[Blazing-Pizza Tutorials](https://www.youtube.com/watch?v=gUfpfCluY34&ab_channel=VenkatMarisetty) 
+[Blazing-Pizza Tutorials](https://www.youtube.com/watch?v=gUfpfCluY34&ab_channel=VenkatMarisetty)      
+[Blazor and Entity Framework Core](https://www.youtube.com/watch?v=yrzNkGeAdno&ab_channel=NickProud)     
 
 [Building Flappy Bird with Blazor: Tutorial 1](https://www.youtube.com/watch?v=wTmZCu16LNU&ab_channel=ErinMcLaughlin)    
 [Building Flappy Bird with Blazor: Tutorial 2](https://www.youtube.com/watch?v=QHBFd6TCFR4&ab_channel=ErinMcLaughlin)    
