@@ -7,6 +7,7 @@
 [Blazor University](https://blazor-university.com/)     
 [Learn Blazor](https://learn-blazor.com/index.htm)     
 [Blazor School](https://blazorschool.com)      
+[GitHub Collection of Blazor Resources](https://github.com/AdrienTorris/awesome-blazor)
 
 Tran, Huy. Blazor Server .NET 6 Fundamentals (p. 1). Blazor School. Kindle Edition. )
 ## YouTube Videos for Blazor
