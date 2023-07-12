@@ -3,10 +3,12 @@
 [Microsoft Blazor with Data](https://docs.microsoft.com/en-gb/learn/modules/interact-with-data-blazor-web-apps/5-exercise-access-data-from-blazor-components)      
 [Microsoft Blazor Documentation](https://docs.microsoft.com/en-us/dotnet/architecture/blazor-for-web-forms-developers/)    
 [Blazor School Intro to Blazor Server](https://blazorschool.com/tutorial/blazor-server/dotnet6/introduction-278815)      
+
 ## Other Blazor Websites
 [Blazor University](https://blazor-university.com/)     
 [Learn Blazor](https://learn-blazor.com/index.htm)     
-[Blazor School](https://blazorschool.com)      
+[Blazor School](https://blazorschool.com)    
+[Radzen Blazor Studio: Rapid Application Development](https://www.radzen.com/blazor-studio/)     
 [GitHub Collection of Blazor Resources](https://github.com/AdrienTorris/awesome-blazor)
 
 Tran, Huy. Blazor Server .NET 6 Fundamentals (p. 1). Blazor School. Kindle Edition. )
