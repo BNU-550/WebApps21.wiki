@@ -31,6 +31,7 @@ It also contains the list of teams for the team project.
 5. [LogBook 5](https://github.com/BNU-550/WebApps21/wiki/LogBook5)
 
 ## Displaying Products to Customers
+This is an example of displaying multiple rows of Cards, 3 per row.  Each Card displays an image and some information.
 ~~~java
 <header class="jumbotron">
     <h1>DigiGame Video Game Listing</h1>
