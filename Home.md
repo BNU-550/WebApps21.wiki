@@ -8,7 +8,7 @@ It also contains the list of teams for the team project.
 [Razor Pages Movies](https://learn.microsoft.com/en-gb/aspnet/core/tutorials/razor-pages/?view=aspnetcore-8.0)     
 [MVC Movies](https://learn.microsoft.com/en-gb/aspnet/core/tutorials/first-mvc-app/start-mvc?view=aspnetcore-8.0&tabs=visual-studio)    
 [Razor Pages Contoso](https://learn.microsoft.com/en-us/aspnet/core/data/ef-rp/intro?view=aspnetcore-8.0&tabs=visual-studio)    
-[MVC Contoso](https://learn.microsoft.com/en-us/aspnet/core/data/ef-mvc/?view=aspnetcore-6.0)    
+[MVC Contoso](https://learn.microsoft.com/en-us/aspnet/core/data/ef-mvc/?view=aspnetcore-8.0)    
 
 ## Derek Blazor Videos
 1. [Introduction to Blazor](https://youtu.be/j7QOrQgWBQE)    
