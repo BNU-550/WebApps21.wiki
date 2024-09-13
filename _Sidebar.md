@@ -18,7 +18,7 @@
 [Grades](https://github.com/BNU-550/WebApps21/wiki/Grade-Distribution)
 # Resources
 [Recorded Videos](https://github.com/BNU-550/WebApps21/wiki/Recorded-Videos)    
-[ASP.NET Core 6](https://github.com/BNU-550/WebApps21/wiki/ASP-Resources)     
+[ASP.NET Core 8](https://github.com/BNU-550/WebApps21/wiki/ASP-Resources)     
 [Blazor](https://github.com/BNU-550/WebApps21/wiki/Blazor)     
 [Filtering Products](https://github.com/BNU-550/WebApps21/wiki/Filtering-Products)     
 [Partial Pages](https://github.com/BNU-550/WebApps21/wiki/Partial-Razor-Pages-Views)    
