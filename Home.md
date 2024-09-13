@@ -3,7 +3,7 @@
 This wiki contains some additional resources for CO550, including the LogBooks for one of the assessments.    
 It also contains the list of teams for the team project.
 
-## Microsoft ASP.NET Tutorials
+## Microsoft ASP.NET 8.0 Tutorials
 
 [Razor Pages Movies](https://learn.microsoft.com/en-gb/aspnet/core/tutorials/razor-pages/?view=aspnetcore-8.0)     
 [MVC Movies](https://learn.microsoft.com/en-gb/aspnet/core/tutorials/first-mvc-app/start-mvc?view=aspnetcore-8.0&tabs=visual-studio)    
