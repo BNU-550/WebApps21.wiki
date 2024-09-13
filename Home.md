@@ -10,7 +10,7 @@ It also contains the list of teams for the team project.
 [Razor Pages Contoso](https://learn.microsoft.com/en-us/aspnet/core/data/ef-rp/intro?view=aspnetcore-8.0&tabs=visual-studio)    
 [MVC Contoso](https://learn.microsoft.com/en-us/aspnet/core/data/ef-mvc/?view=aspnetcore-8.0)    
 
-## Derek Blazor Videos
+## Derek Blazor .NET 6.0 Videos
 1. [Introduction to Blazor](https://youtu.be/j7QOrQgWBQE)    
 2. [Blazor Components - Product List](https://youtu.be/kYOZLwxgwuQ)     
 3. [Dependancy Injection - Shopping Cart](https://youtu.be/XEJvM7Gg-kI)
