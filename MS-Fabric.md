@@ -4,7 +4,7 @@
 A short video explaining the various features and the pricing.  The main aim of Fabric is to integrate all data sources so that there is no need to copy data from one part of the business to another part of the business.  Fabric includes Power BI so that data analytics can be performed on data from any part of the business.
 ## Data in Fabric
 [Data Warehouse vs Lakehouse vs KQL Database](https://www.youtube.com/watch?v=Cs6cEeSSTVw&ab_channel=LearnMicrosoftFabricwithWill)    
-Data on Fabric can come in three forms, LakeHouse, Data Warehouse or a KQL Database.  Code can be written in SQL or Spark to create data views and the data is kept in the same format in all three forms (as tables and files).
+Data on Fabric can come in three forms, LakeHouse, Data Warehouse or a KQL Database.  The data is kept in the same format in all three forms (as tables and files) and Code can be written in SQL or 4 versions of Spark (including a Python version) to create data views.
 ## Power BI (Business Intelligence)
 [Power BI Tutorial](https://www.youtube.com/watch?v=c7LrqSxjJQQ&ab_channel=LeilaGharani)     
 A good demonstration of what you can do in Power BI to display data in a variety of forms.  Datat can be imported from a very large variety of sources, and table relationships added automatically or manually.  Data can be combined and filetered and the resulting graphs and tables shared online or in Teams.
