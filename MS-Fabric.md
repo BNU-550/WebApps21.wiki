@@ -8,3 +8,6 @@ Data on Fabric can come in three forms, LakeHouse, Data Warehouse or a KQL Datab
 ## Power BI (Business Intelligence)
 [Power BI Tutorial](https://www.youtube.com/watch?v=c7LrqSxjJQQ&ab_channel=LeilaGharani)     
 A good demonstration of what you can do in Power BI to display data in a variety of forms.  Datat can be imported from a very large variety of sources, and table relationships added automatically or manually.  Data can be combined and filetered and the resulting graphs and tables shared online or in Teams.
+## Fabric Data Project
+[Yellow Taxis Data Project](https://www.youtube.com/watch?v=CtH1C2EP7e4&ab_channel=PathfinderAnalytics)    
+A video that demonstrates a realistic Fabric project based on Yellow Taxis
